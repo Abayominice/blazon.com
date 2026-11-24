@@ -32,7 +32,7 @@
   "author": {"@type": "Organization", "name": "Blazonshots Editorial Team", "url": "https://blazonshots.com/team.html"},
   "publisher": {"@type": "Organization", "name": "Blazonshots LTD", "url": "https://blazonshots.com/", "logo": {"@type": "ImageObject", "url": "https://blazonshots.com/assets/img/icon-512.png"}},
   "datePublished": "2026-09-22",
-  "dateModified": "2026-09-22",
+  "dateModified": "2026-11-24",
   "mainEntityOfPage": {"@type": "WebPage", "@id": "https://blazonshots.com/blog/choosing-a-tech-stack-for-a-student-app.html"},
   "url": "https://blazonshots.com/blog/choosing-a-tech-stack-for-a-student-app.html",
   "articleSection": "App Development",
@@ -74,12 +74,54 @@
 <p>This is not an argument against learning new tools in general. It is an argument for not learning them for the first time on the project that is supposed to prove whether your idea works. Save the unfamiliar, ambitious tool for the version two rebuild, once the first version has already validated that the product is worth investing further engineering effort into.</p>
 
 <h2>Match the stack to how the app will actually be used</h2>
-<p>Beyond familiarity, the one technical factor genuinely worth weighing early is how the product will actually be used on campus — a consideration covered in more depth in our piece on designing for real-world conditions. A tool choice that assumes fast, stable wifi and current devices will produce a different, often worse, result on the mid-range phones and patchy connections most students actually have. Favouring lightweight, well-supported options that perform reasonably under those conditions matters more, in practice, than almost any other technical decision made at the start of a project.</p>
+<p>Beyond familiarity, the one technical factor genuinely worth weighing early is how the product will actually be used on campus — a consideration covered in more depth in our piece on <a href="designing-campus-apps-for-real-world-conditions.html">designing campus apps for real-world conditions</a>. A tool choice that assumes fast, stable wifi and current devices will produce a different, often worse, result on the mid-range phones and patchy connections most students actually have. Favouring lightweight, well-supported options that perform reasonably under those conditions matters more, in practice, than almost any other technical decision made at the start of a project.</p>
 
 
 <h2>A simple decision rule that actually works</h2>
 <p>When a team is genuinely stuck choosing between options, a useful rule is to pick whichever one at least one team member could start being productive in within a day, rather than the one that requires a week of ramp-up before anything real can be built. Ship the smallest working version with that stack. Learn what the product actually needs from real usage. Decide later, with real evidence in hand, whether the stack needs to change to support what the product has become — a decision made from evidence is always better than one made from speculation at the very start, before you know which features will even matter.</p>
 <p>The teams that finish their first version are rarely the ones with the most sophisticated stack. They are the ones who stopped optimising the choice of tools and started building with whatever tools let them start that same week.</p>
+
+<h2>Starter stacks for common student app ideas</h2>
+<p>The decision rule above works best when you have a short list to choose from. The table below is not a ranking; it pairs common campus app ideas with the kind of stack that usually gets a first version out quickly. Swap any column for something your team already knows well.</p>
+<table>
+  <thead>
+    <tr><th>App idea</th><th>Simplest first version</th><th>Why it fits</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Timetable, notes or past-question library</td><td>A mobile-friendly website (plain HTML/CSS/JavaScript or a framework you know) that can be installed as a progressive web app</td><td>One codebase, no app store review, works on any phone with a browser, and pages can be cached for offline reading</td></tr>
+    <tr><td>Campus marketplace or hostel listings</td><td>A web app on a hosted database and authentication service (a "backend-as-a-service")</td><td>Sign-in, storage and a database without building and maintaining your own server</td></tr>
+    <tr><td>Something that needs the camera, location or notifications</td><td>A cross-platform mobile framework such as Flutter or React Native, if someone on the team already uses it</td><td>One codebase for Android and iOS, with access to phone features a website cannot easily reach</td></tr>
+    <tr><td>Bot or helper inside a chat app</td><td>A small server script using the chat platform's official API</td><td>Students already live in their chat apps, so there is nothing new to install</td></tr>
+  </tbody>
+</table>
+<p>Notice what is missing: microservices, custom servers you manage yourself, and three different databases. Those solve problems you will only have once people are using the product. If you are still unsure whether anyone wants the idea at all, run the one-week test in our guide to <a href="how-to-validate-a-campus-app-idea-in-one-week.html">validating a campus app idea</a> before writing any code.</p>
+
+<h2>Build for data costs, power cuts and budget Android phones</h2>
+<p>In Nigeria and much of Africa, the stack decision is also a decision about who can use your app. Many students buy data in small bundles, charge phones when there is power, and use mid-range or older Android devices with limited storage. A few stack-level choices make a real difference:</p>
+<ul>
+  <li><strong>Keep the download small.</strong> A large app or a heavy first page costs your users real money in data. Check the installed size of your Android build and the total size of your web page's first load, and treat every large library as something that has to earn its place.</li>
+  <li><strong>Cache what can be cached.</strong> Timetables, notes and listings that do not change every minute should still open without a connection. Progressive web apps and most mobile frameworks support local storage and offline caching; decide early which screens must work offline.</li>
+  <li><strong>Expect interrupted requests.</strong> A request that fails halfway because the network dropped should not lose the user's form or create a duplicate payment or post. Save drafts locally and make actions safe to retry.</li>
+  <li><strong>Test on a real budget phone.</strong> Borrow the cheapest Android phone you can find in your hostel and use the app on mobile data, not campus wifi. What feels instant on a developer's laptop can feel broken there.</li>
+</ul>
+
+<h2>Keep running costs near zero, and watch for dollar billing</h2>
+<p>Most hosting, database and authentication services that student teams use offer free tiers, and a first version with a few hundred users can often stay within them. Two practical points catch Nigerian teams out:</p>
+<ul>
+  <li><strong>Many services bill in US dollars.</strong> Paid plans and even some free-tier sign-ups ask for a card that can make international payments. Check what your bank card allows for foreign transactions before you build on a service you might need to pay for, and set up billing alerts or hard spending limits wherever the service offers them.</li>
+  <li><strong>Free tiers have limits that change.</strong> Read the current limits on each provider's own pricing page, note what happens when you exceed them (the service pauses, or starts charging), and avoid designs that make many unnecessary database reads or file downloads.</li>
+</ul>
+<p>Our list of <a href="free-low-cost-tools-for-student-app-builders.html">free and low-cost tools for student app builders</a> is a good place to start when you are choosing the individual services.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Should a student team build a website or a mobile app first?</h3>
+<p>For most first versions, a mobile-friendly website is faster to build, needs no app store approval and works on any phone. Build a native or cross-platform app first only if your core feature genuinely needs phone hardware such as the camera, background location or reliable push notifications.</p>
+<h3>Is it a mistake to learn a new framework for a project?</h3>
+<p>Not always, but it is risky on the first version of a product you want to finish. If the team has no shared skill at all, pick the most widely documented option that one person can start using within a day, and keep the scope very small.</p>
+<h3>Can we change the stack later?</h3>
+<p>Yes, and many products do. A rebuild is far easier once you know which features people actually use. Keep your data in a standard format and your code reasonably organised so that moving later is a project, not a crisis.</p>
+<h3>Which programming language is best for a student app?</h3>
+<p>The one your team already writes most comfortably. Languages matter far less to a first version than familiarity, documentation and how quickly you can get something in front of real users.</p>
 
 <h2>Related articles</h2>
 <ul class="related-articles">

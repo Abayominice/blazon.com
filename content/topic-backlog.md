@@ -35,7 +35,7 @@ Rules for topic choice when a queue runs low (the publisher may add 10 more):
 
 ### Grades & academic performance (pillar: CGPA)
 - [x] How to Calculate Your CGPA in Nigerian Universities (5-Point Scale, With Worked Examples) — kw: how to calculate cgpa — published 2026-11-17
-- [ ] CGPA Classes Explained: First Class, Second Class Upper, Lower and Third Class — kw: cgpa class of degree nigeria
+- [x] CGPA Classes Explained: First Class, Second Class Upper, Lower and Third Class — kw: cgpa class of degree nigeria — published 2026-11-24
 - [ ] How to Write a SIWES Report: Structure, Examples and Common Mistakes — kw: how to write siwes report
 - [ ] How to Raise a Low CGPA: A Semester-by-Semester Recovery Plan — kw: how to improve cgpa
 - [ ] How to Get a SIWES/IT Placement and Make It Count — kw: siwes placement
@@ -82,7 +82,7 @@ Rules for topic choice when a queue runs low (the publisher may add 10 more):
 pension or statutory figure must be verified against an official source.)
 
 - [x] How to Run Payroll in Nigeria: A Step-by-Step Guide for Small Businesses — kw: how to run payroll in nigeria — published 2026-11-17
-- [ ] How to Run Your First Pay Run in Rosta, From Draft to Payslips — kw: rosta payroll
+- [x] How to Run Your First Pay Run in Rosta, From Draft to Payslips — kw: rosta payroll — published 2026-11-24
 - [ ] How PAYE Is Calculated in Nigeria in 2026, With Worked Examples — kw: paye calculation nigeria 2026
 - [ ] Setting Up Salary Structures and Pay Elements in Rosta — kw: salary structure nigeria
 - [ ] How to Run Payroll in Ghana: PAYE and SSNIT Explained — kw: payroll in ghana
