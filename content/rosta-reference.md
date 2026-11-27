@@ -12,7 +12,7 @@ position, a mobile screen, an integration not listed), describe the step in
 general terms or leave it out. Never invent features, prices, customer
 names, testimonials or results. Prices change: when quoting them, say
 "at the time of writing" and link to the pricing page. Last refreshed from the
-app source and pricing page: 15 Nov 2026.
+app source and pricing page: 27 Nov 2026.
 
 ## Who it is for
 - Business owners and HR teams in Nigeria running payroll, whether they use
@@ -95,9 +95,13 @@ country — verify current rates from that country's official tax authority.)
 ## Plans (Nigeria, naira, before 7.5% VAT, at time of writing)
 - The pricing page has a selector for 48 African countries; quote only the
   Nigerian naira prices below and send other readers to the pricing page.
-- 30-day free trial on every plan, no card needed. Billed per active
-  employee per month (anyone in an approved pay run that month, or who signed
-  in that month). Invoices on the 1st for the previous month.
+- **No free trial at the time of writing.** A new account pays for its first
+  month when it signs up: the owner chooses a plan and roughly how many staff
+  they'll pay, and pays through Paystack (card, bank transfer or USSD). That
+  payment covers 30 days. After that, billing is per active employee per month
+  (anyone in an approved pay run that month, or who signed in that month), with
+  invoices on the 1st for the previous month. Never write "free trial" or
+  "no card needed" about Rosta.
 - **Essentials** ₦1,700/employee/month (min ₦17,000): People, Payroll,
   Remittances, Leave, Attendance, Reports, plus the staff app.
 - **Professional** ₦2,300 (min ₦23,000): adds Loans and benefits, Expenses and
@@ -113,8 +117,17 @@ country — verify current rates from that country's official tax authority.)
 - Nigeria's 2026 PAYE calculation was signed off by a chartered accountant.
 
 ## Getting started
-- Create an account at /signup. The dashboard shows "Finish setting up" with
-  four setup steps to get the workspace ready.
+- Create an account at /signup with a **work email** (an address on the
+  company's own domain). Gmail, Yahoo, Outlook and other personal email
+  addresses are not accepted for new accounts.
+- After confirming the email and setting a password, the owner sees "One step
+  left: activate <company name>": choose a plan, enter roughly how many staff,
+  and pay the first month. Rosta then opens on **Move your staff into Rosta**
+  (People → Import) with a "Run your first payroll" button when the import is done.
+- The dashboard shows "Finish setting up" with setup steps to get the workspace ready.
+- Help: notable features have a small "i" icon that explains them (hover on a
+  computer, tap on a phone). Help & support (in the account menu) has a message
+  form to the Rosta team and WhatsApp on 0812 131 8795.
 - Settings → Companies: each company gets its own staff, payroll and roles.
 - Settings → Users: "Invite a user" — they get an email link to set a password.
 - Settings → Branding: logo and colours shown on the sign-in page, app, emails
@@ -127,8 +140,23 @@ country — verify current rates from that country's official tax authority.)
 - Settings → Audit: an audit log of changes.
 
 ## People (employee records)
-- People → Add employee (personal details, employment) or People → Import
-  employees (import wizard from a spreadsheet); People → Export.
+- People → Add employee (personal details, employment), or **Move your staff
+  into Rosta** (People → Import): upload the staff list or payroll sheet exactly
+  as it is — your own Excel (.xlsx) or CSV, or an export from another payroll
+  tool. Rosta finds the header row and the right sheet, works out what each
+  column is (names, staff ID, email, phone, job, department, branch, grade,
+  start date, state, TIN, PFA, RSA PIN, bank, account number, pay), splits full
+  names, reads dates in any common format, fixes account numbers Excel cut the
+  leading zero off, and recognises bank nicknames such as "GTB". It brings in
+  salaries (gross pay, or basic plus allowances added up; monthly or yearly —
+  it shows an example to confirm), creates missing departments, branches and
+  grades, and takes the company's salary split from the file's basic, housing
+  and transport columns. Tax, pension and net pay columns are ignored because
+  Rosta works them out. Nothing in the file blocks the import: rows with no name
+  or already in Rosta are left out, and anything unreadable is left blank and
+  listed to fill in later. You can check and change how each column was read.
+  Old .xls files must be saved as .xlsx first; PDF payslips can't be imported.
+  People → Export.
 - People → Structure: departments, branches and grades.
 - Employee record: personal details, next of kin and emergency contact,
   status, pay, documents.
@@ -163,6 +191,10 @@ country — verify current rates from that country's official tax authority.)
 - Payroll → Tax reliefs: employees declare rent and other reliefs with proof;
   approved reliefs reduce PAYE from the next pay run; rent relief needs proof
   of payment.
+- **AI payroll check:** on a calculated pay run, "Check this run" gives a
+  plain-English review before approval (for example a big change in someone's
+  net pay with no reason given). Rosta works out every figure itself; the AI only
+  explains them and never sees bank details or tax IDs.
 - Payroll → Calculator: net pay from gross, or the gross needed for a target
   net, using the company's structures and settings — useful for job offers.
 - **Pay runs** (Payroll → Pay runs). Each month: create the run, add one-off
@@ -233,8 +265,16 @@ country — verify current rates from that country's official tax authority.)
 ## Recruitment (Professional and up)
 - Jobs, applications, candidates and talent pool, interviews, offers, a
   careers page, approvals and privacy settings. Add candidates from referrals,
-  agencies or CVs received elsewhere. An AI CV-screening add-on is planned
-  ("coming soon") — say so only as coming soon, never as available.
+  agencies or CVs received elsewhere.
+- **AI in recruitment** (live from 27 Nov 2026): on an application, "Review
+  with AI" reads the CV (PDF or Word .docx), cover note and answers against the
+  job and gives a match score (80+ strong, 55–79 possible, under 55 weak), which
+  key requirements are met, strengths, gaps, things to verify and interview
+  questions. On a job, "Review applicants with AI" reviews applicants in batches
+  and sorts the best matches first. On the job form, "Write it with AI" drafts the
+  job description from the title, type, location and a few notes. The AI is told
+  to ignore name, age, gender and background; its output is a suggestion and
+  people make the decision. Do not claim it is perfect or replaces interviews.
 
 ## Performance (Professional and up)
 - Review cycles (launching creates reviews and tells reviewers), company and
