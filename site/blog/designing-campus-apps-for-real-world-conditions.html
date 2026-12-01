@@ -44,7 +44,7 @@
     }
   },
   "datePublished": "2026-09-15",
-  "dateModified": "2026-09-15",
+  "dateModified": "2026-12-01",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://blazonshots.com/blog/designing-campus-apps-for-real-world-conditions.html"
@@ -94,9 +94,47 @@
 <p>Where possible, expensive background processes should be opt-in rather than default, and should be clearly explained — "enable live location for faster matching" is a request a user can make an informed choice about, in a way that silent background tracking never is.</p>
 
 
+<h2>Designing around power cuts and phones on low battery</h2>
+<p>On many Nigerian campuses, power is not guaranteed in hostels or lecture halls, and students plan their day around where they can charge. A phone at 15% in the evening is a normal state, not an emergency. That changes how an app should behave when it matters most.</p>
+<ul>
+  <li><strong>Put the one essential task first.</strong> If a student opens your app to check a timetable, a venue or a deadline, that information should be on the first screen and readable within a second or two, without waiting for a feed, a banner or a login refresh.</li>
+  <li><strong>Make the most-used information available offline.</strong> A timetable, saved notes or a ticket that was loaded once should still open when the network or the phone's data is switched off to save battery.</li>
+  <li><strong>Avoid unnecessary background work.</strong> Frequent background syncing, polling for updates every few seconds and keeping location on all the time all drain a battery that may not be recharged until the next day. Sync when the app opens and when the user asks, unless real-time updates are the whole point of the feature.</li>
+  <li><strong>Respect the system's battery saver.</strong> Android and iOS both have low-power modes that restrict background activity. Test your app with them switched on, because many students leave them on permanently.</li>
+</ul>
+
+<h2>Keeping downloads and app size small</h2>
+<p>Storage is the other quiet constraint. Students on budget phones are constantly deleting apps, photos and WhatsApp media to free space, and the largest apps that are opened least often are the first to go. Every megabyte of your install size and every large update also costs data to download.</p>
+<p>Some practical habits help:</p>
+<ul>
+  <li><strong>Check your install and update size</strong> on every release, and treat a sudden jump as a bug to investigate.</li>
+  <li><strong>On Android, publish with an Android App Bundle</strong> so that Google Play delivers only the code and resources each device needs, instead of one large package for every phone.</li>
+  <li><strong>Load heavy content on demand.</strong> Course materials, videos and image galleries should download when a student asks for them, ideally with the file size shown first ("Lecture slides, 4.2 MB").</li>
+  <li><strong>Consider a progressive web app</strong> for simple tools. A web app that can be added to the home screen and cache pages for offline use avoids the app store download altogether, which suits a product students may only need a few times a semester. Our guide to <a href="choosing-a-tech-stack-for-a-student-app.html">choosing a tech stack for a student app</a> compares this with native and cross-platform options.</li>
+</ul>
+
+<h2>A practical test routine for campus conditions</h2>
+<p>Good intentions about real-world conditions fade unless they are built into how the team tests. A simple routine before every release might look like this:</p>
+<ol>
+  <li><strong>Test on the cheapest phone you can borrow,</strong> not only the team's own phones. An older Android phone with limited storage and RAM exposes slow screens and crashes that a newer device hides.</li>
+  <li><strong>Throttle the network.</strong> Browser developer tools and Android's developer options let you simulate a slow or unstable mobile connection. Use them for every key flow: signing up, signing in, loading the main screen and submitting a form.</li>
+  <li><strong>Switch the network off mid-action.</strong> Start submitting something, turn on airplane mode, then turn it off again. Check that nothing is lost, nothing is submitted twice and the app tells the user honestly what happened.</li>
+  <li><strong>Watch the data meter.</strong> Note how much data a typical session uses in the phone's settings. If ten minutes of ordinary use costs more than you would expect, find out which images, videos or background requests are responsible.</li>
+  <li><strong>Test where students actually are.</strong> Walk through a hostel, a busy lecture hall and the library with the app open. Ten minutes on campus often reveals more than a day of office testing. If you are running a pilot, our guide to <a href="running-a-campus-beta-test-that-produces-useful-feedback.html">running a campus beta test</a> explains how to collect useful feedback about these problems.</li>
+</ol>
+
 <h2>Real conditions are not an edge case — they are the main case</h2>
 <p>It is tempting to treat poor connectivity, older devices, and limited data as edge cases to handle later, after the core product is polished. On most campuses, for a significant share of the student population, these are not edge cases. They are the everyday, default conditions the product will actually be used under. Building for the ideal case first and patching in resilience later almost always produces a worse result than designing for realistic conditions from the beginning, because the two approaches lead to genuinely different architectural decisions, not just different polish.</p>
 <p>The products that end up trusted and widely used across a campus are rarely the ones with the most features. They are the ones that simply work, reliably, for the student standing in a crowded corridor with two bars of signal and thirty percent battery, trying to get one specific thing done before their next class starts.</p>
+<h2>Frequently asked questions</h2>
+<h3>Should a campus app work fully offline?</h3>
+<p>Not every feature needs to, but the information students look up most often should. A good rule is that anything a student has already loaded once, such as a timetable, a saved note or a ticket, should still open without a connection, and anything they submit while offline should be saved and sent when the connection returns.</p>
+<h3>How small should a student app be?</h3>
+<p>There is no fixed number, but smaller is always better for students with limited storage and data. Track your install and update sizes on every release, remove unused libraries and assets, and load large content only when a user asks for it.</p>
+<h3>Is a web app better than a native app for students?</h3>
+<p>It depends on the product. A progressive web app avoids an app store download and works well for simple tools used occasionally. A native app suits features that need deep access to the phone, such as notifications that must arrive reliably or heavy offline use. Many student teams start with the web and move to native once usage justifies it.</p>
+<h3>How can I test on slow networks without travelling to campus?</h3>
+<p>Use the network throttling options in browser developer tools and Android's developer settings to simulate slow and unstable connections, and test on an older, cheaper phone. These catch most problems, but a short walk-through on a real campus is still worth doing before launch.</p>
 
 <h2>Related articles</h2>
 <ul class="related-articles">
