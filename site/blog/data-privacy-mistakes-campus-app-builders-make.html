@@ -44,7 +44,7 @@
     }
   },
   "datePublished": "2026-09-15",
-  "dateModified": "2026-09-15",
+  "dateModified": "2026-12-04",
   "mainEntityOfPage": {
     "@type": "WebPage",
     "@id": "https://blazonshots.com/blog/data-privacy-mistakes-campus-app-builders-make.html"
@@ -98,8 +98,55 @@
 <p>Eventually, a user will ask to have their account and data removed — because they graduated, because they simply changed their mind, or because they are uncomfortable with something the app does. Many student products have no defined process for this beyond "someone on the team will look into it eventually." That gap is fine while the product has thirty users. It becomes a real liability once it has three thousand.</p>
 <p>Building the deletion process early, even as a manual internal checklist rather than an automated feature, is worth doing before it is urgently needed. It forces the team to actually map where user data lives across the system — which is useful information on its own, since most teams discover data copies they had forgotten about the first time they try to do this properly.</p>
 
+<h2>What Nigeria's data protection law means for a student-built app</h2>
+<p>If your app is used by people in Nigeria, the <a href="https://ndpc.gov.ng" rel="noopener" target="_blank">Nigeria Data Protection Commission</a> (NDPC) is the regulator to know. It oversees the Nigeria Data Protection Act 2023 (NDPA), and in March 2025 it issued the General Application and Implementation Directive (GAID), which explains how the Act applies in practice and replaced the older Nigeria Data Protection Regulation 2019. A small student team is not exempt simply because it is small or unpaid. The obligations scale with how much data you process and how sensitive it is, but the core ideas apply from your first user.</p>
+<p>In plain terms, the principles that matter most for a campus app are:</p>
+<ul>
+<li><strong>Have a lawful basis for each kind of data.</strong> The GAID lists six: consent, contractual obligation, legal obligation, vital interest, public interest and legitimate interest. For most campus apps the realistic bases are consent (the user agreed, clearly and specifically) and contract (you need the data to deliver the service they signed up for).</li>
+<li><strong>Collect only what the purpose needs</strong>, and keep it only as long as you need it. This is the "just in case" mistake above, written into law.</li>
+<li><strong>Be careful with sensitive data.</strong> The Act treats categories such as health status, religious beliefs, ethnic origin, political opinions and biometric data as sensitive, with stricter conditions. An accommodation app that asks about disabilities, or a society app that records religious affiliation, is in this territory.</li>
+<li><strong>Get parental consent for children.</strong> The Act requires consent from a parent or guardian where the data subject is a child, and Nigerian law generally defines a child as anyone under 18. Many first-year students are 16 or 17, so an app that relies on consent should not assume every student user is an adult.</li>
+<li><strong>Respect users' rights</strong>, including access to their data, correction, withdrawal of consent and deletion.</li>
+</ul>
+<p>This is a general overview, not legal advice. If your app grows, handles sensitive data or starts earning money, read the NDPC's own guidance and get proper advice on whether you need to register with the Commission.</p>
+
+<h2>A one-page data map you can build this week</h2>
+<p>Every fix in this article is easier once you know where your data actually lives. A data map does not need special software. A table in a shared document is enough:</p>
+<table>
+<thead><tr><th>Data</th><th>Why we collect it</th><th>Where it is stored</th><th>Who can access it</th><th>When we delete it</th></tr></thead>
+<tbody>
+<tr><td>Name, email</td><td>Account sign-in</td><td>Main database</td><td>Two named admins</td><td>30 days after account deletion</td></tr>
+<tr><td>Department, level</td><td>Show the right timetable</td><td>Main database</td><td>App logic only</td><td>With the account</td></tr>
+<tr><td>Phone number</td><td>Marketplace contact (optional)</td><td>Main database</td><td>Shown only to a buyer after a user accepts</td><td>With the account</td></tr>
+<tr><td>Crash reports</td><td>Fix bugs</td><td>Analytics provider</td><td>Developers</td><td>Provider's retention setting</td></tr>
+</tbody>
+</table>
+<p>Fill in one row per field and per third-party service. Then look for three warning signs: a row with no clear purpose (stop collecting it), a row where "who can access it" is "everyone on the team" (tighten it), and a row with no deletion rule (decide one). Add any data copies you find along the way: the CSV someone exported for a hackathon demo, the screenshots in a WhatsApp group, the test database seeded with real users. Your data map also becomes the outline of an honest privacy policy, which solves the "policy describes a different product" problem.</p>
+<p>The infrastructure you choose affects this table too. When you pick a backend, check where data is hosted, whether you can set access rules per user, and how easy it is to delete one person's records. Our guide to <a href="choosing-a-tech-stack-for-a-student-app.html">choosing a tech stack for a student app</a> covers those trade-offs.</p>
+
+<h2>What to do if user data leaks</h2>
+<p>Even careful teams make mistakes: a database left publicly readable, an admin password shared in a group chat, a laptop stolen in the hostel with an unencrypted export on it. Deciding what you will do before it happens means you act calmly instead of hoping nobody notices.</p>
+<ol>
+<li><strong>Contain it.</strong> Close the open database, rotate passwords and API keys, revoke the lost device's access and remove the exposed file.</li>
+<li><strong>Work out what was exposed.</strong> Which data, how many users, for how long, and whether anyone actually accessed it. Your data map makes this much faster.</li>
+<li><strong>Notify where required.</strong> The GAID requires data controllers to notify the NDPC within 72 hours of becoming aware of a personal data breach, and to tell affected users immediately where the breach may pose a high risk to them. If you are unsure whether your situation meets the threshold, get advice quickly; the clock does not wait.</li>
+<li><strong>Tell users plainly.</strong> Say what happened, what data was involved, what you have done, and what they should do (for example, change a reused password). Campus communities talk; an honest message from you lands far better than a screenshot from someone else.</li>
+<li><strong>Fix the cause and write it down.</strong> Record what happened and what you changed, so the same mistake does not recur when the team changes next session.</li>
+</ol>
+<p>The users on the other side of this are students who are learning to protect themselves too. Our guide on <a href="how-students-can-protect-personal-data-on-campus-apps.html">how students can protect their personal data on campus apps</a> shows what careful users look for, and it is a useful checklist for builders.</p>
+
 <h2>Trust is a design decision, not an afterthought</h2>
 <p>None of this requires a legal team or a security budget that a student project does not have. It requires treating privacy as a design constraint from the first day, in the same way screen size or loading speed is treated as a design constraint — not as paperwork to handle once the product works. Campus apps live inside small, tightly connected communities where reputational damage travels fast and is hard to undo. The teams that build with restraint about what they collect, clarity about who can see what, and an honest, current privacy policy are the ones that keep the trust of the community they were built to serve.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Does the Nigeria Data Protection Act apply to a free student app?</h3>
+<p>Being free or student-run does not take an app outside the Act. It applies to the processing of personal data of people in Nigeria, and how much it asks of you depends on factors such as how many users you have and how sensitive the data is. Read the NDPC's guidance or get advice once your app has real users.</p>
+<h3>Do I need a privacy policy for a campus app?</h3>
+<p>Yes. Users need to know what you collect, why, who you share it with and how to ask for deletion, and app stores generally require a privacy policy link for apps that collect personal data. Keep it short, specific and up to date with what the app actually does.</p>
+<h3>Can I collect data from students under 18?</h3>
+<p>Be careful. Where you rely on consent and the user is a child, the Act requires consent from a parent or guardian, and a child is generally anyone under 18 in Nigeria. Avoid collecting more than you need from younger users, and do not assume every student is an adult.</p>
+<h3>How quickly must a data breach be reported in Nigeria?</h3>
+<p>Under the NDPC's GAID, data controllers must notify the Commission within 72 hours of becoming aware of a personal data breach, and notify affected people immediately where the breach may pose a high risk to them.</p>
 
 <h2>Related articles</h2>
 <ul class="related-articles">
