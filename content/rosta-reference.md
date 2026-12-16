@@ -108,12 +108,27 @@ country — verify current rates from that country's official tax authority.)
   requests, Recruitment, Performance, Documents, own domain.
 - **Enterprise** ₦2,900 (min ₦29,000): adds Assets, API access, webhooks,
   report builder.
-- **Own platform** (flat monthly, own name/logo/domain, no "Powered by Rosta",
-  all modules): up to 50 staff ₦200,000; up to 200 ₦650,000; up to 1,000
-  ₦2,700,000; yearly billing gives 12 months for the price of 10.
-- **Reseller** ₦1,600/employee (min ₦100,000) and **Reseller Plus** ₦2,000
-  (min ₦150,000) for bureaus and HR firms, across all clients, fully branded.
-- Add-on: a branded mobile app for own-platform and reseller plans.
+- **White-label licences** (the main offer for HR firms, payroll bureaus,
+  accountants and larger companies): a lifetime, non-exclusive licence to the
+  buyer's own copy of Rosta's source code, under their own name, logo, colours,
+  domain and database, with no Rosta branding and no per-employee fees. They can
+  use it for their own staff and serve as many client companies as they like at
+  their own prices; they can't sell, give away or license the code itself.
+  Never write that the buyer "owns Rosta" or gets exclusivity.
+  - **Standard licence** ₦2,000,000 one-off, or 8 monthly instalments of
+    ₦250,000 with no interest. Hosting from year two ₦600,000 a year.
+  - **Custom licence** from ₦4,800,000 (8 × ₦600,000): Standard plus up to 30
+    working days of custom features (integrations, approval flows, reports,
+    modules, a branded mobile app under the buyer's own store accounts); extra
+    days ₦100,000 each. Hosting from year two ₦900,000 a year.
+  - Live after the first instalment; the source code is handed over after the
+    4th (or once a payment in full is in). Set-up and data move included; the
+    first year of hosting is included (servers, database, backups, email,
+    security and tax-rule updates; up to about 1,000 staff). Prices before VAT.
+  - Other countries: the naira price × the country's price factor, shown on
+    https://blazonshotsltd.com/white-label for each country.
+  - The monthly own-platform and reseller plans are no longer offered (existing
+    subscribers keep theirs).
 - Nigeria's 2026 PAYE calculation was signed off by a chartered accountant.
 
 ## Getting started
@@ -287,15 +302,15 @@ country — verify current rates from that country's official tax authority.)
   unchangeable once issued; expiring documents list with reminders 30 days
   and 7 days before and on the day.
 
-## Assets (Enterprise and own-platform)
+## Assets (Enterprise and licences)
 - Add an asset, give it to someone, history and details.
 
 ## Reports and developers
 - Reports (e.g. people by department); report builder on Enterprise and up.
 - Settings → Developers: API keys for accounting/ERP/HR portals and signed
-  webhooks (Enterprise, own platform, Reseller Plus).
+  webhooks (Enterprise, and every licence).
 
-## Bureaus and HR firms (reseller plans)
+## Bureaus and HR firms (white-label licence)
 - Clients → New client company: its own employees, pay runs, policies and
   statutory registrations; run everything for them or invite their admin.
   Clients → staff and calendar across clients.
