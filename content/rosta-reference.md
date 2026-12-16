@@ -109,22 +109,24 @@ country — verify current rates from that country's official tax authority.)
 - **Enterprise** ₦2,900 (min ₦29,000): adds Assets, API access, webhooks,
   report builder.
 - **White-label licences** (the main offer for HR firms, payroll bureaus,
-  accountants and larger companies): a lifetime, non-exclusive licence to the
-  buyer's own copy of Rosta's source code, under their own name, logo, colours,
-  domain and database, with no Rosta branding and no per-employee fees. They can
-  use it for their own staff and serve as many client companies as they like at
-  their own prices; they can't sell, give away or license the code itself.
-  Never write that the buyer "owns Rosta" or gets exclusivity.
+  accountants and larger companies): a one-time fee, instead of a monthly one,
+  for Rosta customised to the buyer's taste under their own name, logo,
+  colours, sign-in page, email sender name and domain, with no "Powered by
+  Rosta" and every feature. No monthly or per-employee fees. Rosta hosts, runs
+  and maintains it. They can use it for their own staff and serve as many
+  client companies as they like at their own prices. They do NOT get the source
+  code and can't copy, resell or run the platform anywhere else: never write
+  that the buyer gets the code, owns Rosta or gets exclusivity.
   - **Standard licence** ₦2,000,000 one-off, or 8 monthly instalments of
     ₦250,000 with no interest. Hosting from year two ₦600,000 a year.
   - **Custom licence** from ₦4,800,000 (8 × ₦600,000): Standard plus up to 30
     working days of custom features (integrations, approval flows, reports,
     modules, a branded mobile app under the buyer's own store accounts); extra
     days ₦100,000 each. Hosting from year two ₦900,000 a year.
-  - Live after the first instalment; the source code is handed over after the
-    4th (or once a payment in full is in). Set-up and data move included; the
-    first year of hosting is included (servers, database, backups, email,
-    security and tax-rule updates; up to about 1,000 staff). Prices before VAT.
+  - Live after the first instalment (or once a payment in full is in). Set-up
+    under their brand and data move included; the first year of hosting and
+    maintenance is included (servers, database, backups, email, security and
+    tax-rule updates; up to about 1,000 staff). Prices before VAT.
   - Other countries: the naira price × the country's price factor, shown on
     https://blazonshotsltd.com/white-label for each country.
   - The monthly own-platform and reseller plans are no longer offered (existing
