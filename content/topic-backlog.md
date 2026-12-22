@@ -40,7 +40,7 @@ Rules for topic choice when a queue runs low (the publisher may add 10 more):
 - [x] How to Raise a Low CGPA: A Semester-by-Semester Recovery Plan — kw: how to improve cgpa — published 2026-12-01
 - [x] How to Get a SIWES/IT Placement and Make It Count — kw: siwes placement — published 2026-12-04
 - [x] Converting a 5-Point CGPA to a 4.0 GPA for Scholarships and Masters Applications — kw: convert cgpa to gpa — published 2026-12-08
-- [ ] What Carry-Overs Really Do to Your CGPA (and How to Clear Them Fast) — kw: carry over cgpa
+- [x] What Carry-Overs Really Do to Your CGPA (and How to Clear Them Fast) — kw: carry over cgpa — published 2026-12-22
 
 ### Study skills
 - [ ] How to Read for Exams When You Have Less Than Two Weeks — kw: how to read for exams fast
@@ -87,7 +87,7 @@ pension or statutory figure must be verified against an official source.)
 - [x] Setting Up Salary Structures and Pay Elements in Rosta — kw: salary structure nigeria — published 2026-12-01
 - [x] How to Run Payroll in Ghana: PAYE and SSNIT Explained — kw: payroll in ghana — published 2026-12-04
 - [x] Pension Contributions in Nigeria: Employer and Employee Rates Explained — kw: pension contribution nigeria — published 2026-12-08
-- [ ] Paying Salaries Straight From Paystack or Flutterwave With Rosta Payouts — kw: pay salaries with paystack
+- [x] Paying Salaries Straight From Paystack or Flutterwave With Rosta Payouts — kw: pay salaries with paystack — published 2026-12-22
 - [ ] NHF, NSITF and ITF: What Nigerian Employers Must Remit and When — kw: nhf nsitf itf remittance
 - [ ] How to Run Payroll in Kenya: PAYE, NSSF, SHIF and the Housing Levy — kw: payroll in kenya
 - [ ] Tracking Every Remittance and Deadline in Rosta — kw: payroll remittance tracking

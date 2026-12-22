@@ -15,6 +15,8 @@
 
 Original, practical articles on student technology, campus app development, and digital trust and safety. See the [Editorial Policy](https://blazonshots.com/editorial-policy.html) for how content is produced and reviewed.
 
+- [How to Pay Salaries From Paystack or Flutterwave With Rosta](https://blazonshots.com/blog/pay-salaries-with-paystack-flutterwave-rosta.html)
+- [What Carry-Overs Do to Your CGPA (and How to Clear Them Fast)](https://blazonshots.com/blog/carry-over-cgpa.html)
 - [Pension Contributions in Nigeria: Employer and Employee Rates](https://blazonshots.com/blog/pension-contribution-nigeria.html)
 - [How to Convert a 5-Point CGPA to a 4.0 GPA (and When Not To)](https://blazonshots.com/blog/convert-cgpa-to-gpa.html)
 - [How to Run Payroll in Ghana: PAYE and SSNIT Explained](https://blazonshots.com/blog/payroll-in-ghana.html)

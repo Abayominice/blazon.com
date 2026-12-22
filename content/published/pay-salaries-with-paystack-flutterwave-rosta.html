@@ -1,0 +1,129 @@
+<!--meta
+{
+  "slug": "pay-salaries-with-paystack-flutterwave-rosta",
+  "title": "How to Pay Salaries From Paystack or Flutterwave With Rosta",
+  "description": "Pay staff straight from your own Paystack or Flutterwave balance with Rosta Payouts: setup, account name checks, fees, failed transfers and the controls to keep.",
+  "category": "Rosta Guides",
+  "card_summary": "A step-by-step guide to Rosta Payouts: fund your Paystack or Flutterwave balance, check every salary account name, pay an approved run and handle failed or reversed transfers.",
+  "related": ["first-pay-run-in-rosta", "how-to-run-payroll-in-nigeria", "salary-structure-pay-elements-rosta"]
+}
+-->
+<p class="lead">To pay salaries from Paystack or Flutterwave with Rosta, you approve your pay run, make sure your company's own Paystack or Flutterwave balance covers the total net pay plus transfer fees, then use <strong>Payroll → Payouts</strong> to send each salary straight from that balance. Before money moves, Payouts checks that each salary account belongs to the right person (a name check), which catches mistyped account numbers and some fraud attempts. This guide walks through each step, shows how to work out the balance you need, and explains what to do when a transfer fails or is reversed.</p>
+
+<h2>What Rosta Payouts does, and where it works</h2>
+<p>Most small businesses pay salaries by typing each staff member's account into their bank app, or by uploading a bulk payment file. Both work, but both rely on someone copying account numbers correctly every month. Payouts takes the net pay figures from an approved Rosta pay run and sends them from your own payment provider balance, so nobody retypes amounts or account numbers.</p>
+<p>Three points are worth being clear about from the start:</p>
+<ul>
+  <li><strong>The money stays in your own account until it is paid.</strong> Payouts pays from your company's own Paystack or Flutterwave balance. You fund that balance yourself, the same way you would fund it for any other transfer.</li>
+  <li><strong>It pays approved runs.</strong> A pay run moves through Draft, Calculated, Submitted, Approved, Paid and Closed. Payouts comes after approval, which by default needs a second person who did not prepare or submit the run.</li>
+  <li><strong>It is part of Payroll.</strong> Payroll is included from the Essentials plan, which at the time of writing costs ₦1,700 per active employee per month (minimum ₦17,000) before 7.5% VAT. Prices change and differ by country, so check the <a href="https://blazonshotsltd.com/pricing" rel="noopener" target="_blank">Rosta pricing page</a>.</li>
+</ul>
+<p>Rosta runs payroll in 48 African countries, but Paystack and Flutterwave do not operate everywhere. Where neither is available, Rosta uses a bank file instead. These are the countries where Payouts can pay through a provider:</p>
+<table>
+  <thead>
+    <tr><th>Country</th><th>Currency</th><th>Payout options in Rosta</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Nigeria</td><td>NGN</td><td>Paystack, Flutterwave</td></tr>
+    <tr><td>Ghana</td><td>GHS</td><td>Paystack, Flutterwave</td></tr>
+    <tr><td>Kenya</td><td>KES</td><td>Paystack, Flutterwave</td></tr>
+    <tr><td>South Africa</td><td>ZAR</td><td>Paystack</td></tr>
+    <tr><td>Uganda</td><td>UGX</td><td>Flutterwave</td></tr>
+    <tr><td>Tanzania</td><td>TZS</td><td>Flutterwave</td></tr>
+    <tr><td>Rwanda</td><td>RWF</td><td>Flutterwave</td></tr>
+  </tbody>
+</table>
+<p>Every other country Rosta supports uses a bank file. Outside Nigeria, Rosta's tax and contribution rules are researched starting rules that have not been reviewed by a local accountant, so have a local accountant confirm your settings under Payroll → Settings → Tax and contribution rules before your first live run. Nigeria's 2026 PAYE rules were signed off by a chartered accountant.</p>
+
+<h2>What you need before your first payout</h2>
+<p>Get these in place a few days before pay day, not on the morning itself.</p>
+<ol>
+  <li><strong>A business account with your provider that can make transfers.</strong> Paystack's support pages say transfers are only available to registered businesses, and its developer documentation lists transfers as available to businesses in Nigeria, Ghana, South Africa and Kenya. Flutterwave pays transfers from your available balance in the currency you are sending. If you have only ever used your account to collect payments, confirm with your provider that transfers are switched on.</li>
+  <li><strong>Correct bank details for every employee.</strong> Payouts checks names against accounts, but you still need the right bank and account number on each employee record. When you import staff with <strong>Move your staff into Rosta</strong> (People → Import), Rosta fixes account numbers Excel cut the leading zero off and recognises bank nicknames such as "GTB". Fill in anything the import listed as unreadable.</li>
+  <li><strong>A second approver.</strong> Under Settings → Users, use "Invite a user" to add the person who will approve pay runs. Under Payroll → Settings you can see how approval works: whoever prepared or submitted a run cannot approve it, unless you allow self-approval, which is then marked on the run.</li>
+  <li><strong>Two-factor sign-in.</strong> Turn it on under Settings → Security for everyone who can prepare, approve or pay payroll. Settings → Security is also where Rosta keeps its sign-in and payment protections.</li>
+  <li><strong>A completed pay run.</strong> If this is your first month in Rosta, our guide to <a href="first-pay-run-in-rosta.html">running your first pay run in Rosta</a> covers setup, calculation and approval in detail.</li>
+</ol>
+
+<h2>Step by step: paying an approved run through Payouts</h2>
+
+<h3>Step 1: get the run approved</h3>
+<p>Calculate the run, read the figures and use <strong>Check this run</strong> for a plain-English review of anything unusual, such as a big change in someone's net pay with no reason given. Rosta works out every figure itself; the AI only explains them and never sees bank details or tax IDs. Submit the run, and have your approver approve it.</p>
+
+<h3>Step 2: work out how much the balance must hold</h3>
+<p>Your balance needs to cover the total net pay in the run plus your provider's transfer fees. Statutory deductions such as PAYE and pension are not part of the salary transfers; they are paid separately to the agencies (see Step 6). Fund the balance from your company bank account before you start, and allow time for the top-up to arrive. Paystack's support page says topping up a Nigerian or Ghanaian balance is free.</p>
+
+<h3>Step 3: open Payroll → Payouts</h3>
+<p>Choose the approved run and the provider you want to pay from. Rosta pays from your company's own Paystack or Flutterwave balance, so the first time you use Payouts you will need to connect that account. Follow the on-screen steps, and if anything is unclear, use Help &amp; support in the account menu, which has a message form to the Rosta team and WhatsApp on 0812 131 8795.</p>
+
+<h3>Step 4: review the name check</h3>
+<p>Before money moves, Payouts checks that each salary account belongs to the right person. Look at every mismatch before you pay. Common causes are innocent: a nickname on the employee record, a missing middle name, or a married name the bank has not updated. Others are not: a mistyped digit that points to a stranger's account, or a bank detail that was changed recently by someone other than the employee. Never pay a mismatch you cannot explain. Hold that person's payment, confirm the details with them in person or by phone, and correct the record.</p>
+<p>If an employee needs to change their bank details, they can ask through <strong>People → Change requests</strong>. Approving the request applies the change, and bank detail changes notify the employee, so the real account holder hears about any attempt to redirect their salary.</p>
+
+<h3>Step 5: pay, then watch the statuses</h3>
+<p>Send the payments and keep an eye on each transfer until it settles. Paystack's support page says most transfers become successful within seconds. When the pay run is paid, it moves to Paid, and staff can see their payslips under <strong>My payslips</strong>; you can also email payslips.</p>
+
+<h3>Step 6: remit deductions and close the run</h3>
+<p>Salaries are only half of payroll. <strong>Remittances</strong> lists everything the approved run owes to tax, pension and other agencies, with due dates. In Nigeria, Rosta uses PAYE to the State Internal Revenue Service by the 10th of the month after salaries are paid and pension to the Pension Fund Administrator within 7 working days of paying salaries. Our guide to <a href="pension-contribution-nigeria.html">pension contributions in Nigeria</a> explains the rates and deadlines. Record each payment with its receipt, then close the run.</p>
+
+<h2>Worked example: how much to fund and what fees to expect</h2>
+<p>Paystack publishes its transfer fees on its support site. At the time of writing, its Transfers article lists these Nigerian fees per transfer: ₦10 for transfers of ₦5,000 and below, ₦25 for ₦5,001 to ₦50,000, and ₦50 above ₦50,000. The same page notes a ₦50 stamp duty for transfers of ₦10,000 and above. It also lists a minimum transfer of ₦50 and a maximum single transfer of ₦10,000,000. Check <a href="https://support.paystack.com/en/articles/2132866" rel="noopener" target="_blank">Paystack's current transfer fees</a> before you rely on these figures. Flutterwave returns the fee for each transfer and has a fee lookup in its <a href="https://developer.flutterwave.com/docs/making-payments/transfers/overview" rel="noopener" target="_blank">transfers documentation</a>; check the fees shown on your own Flutterwave dashboard.</p>
+<p>Say a Lagos business pays ten staff through Paystack: four earn ₦48,000 net and six earn ₦120,000 net.</p>
+<table>
+  <thead>
+    <tr><th>Item</th><th>Calculation</th><th>Amount</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Net pay, four staff</td><td>4 × ₦48,000</td><td>₦192,000</td></tr>
+    <tr><td>Net pay, six staff</td><td>6 × ₦120,000</td><td>₦720,000</td></tr>
+    <tr><td>Transfer fees, ₦5,001–₦50,000 band</td><td>4 × ₦25</td><td>₦100</td></tr>
+    <tr><td>Transfer fees, above ₦50,000</td><td>6 × ₦50</td><td>₦300</td></tr>
+    <tr><td>Stamp duty, if it applies as Paystack's page describes</td><td>10 × ₦50</td><td>₦500</td></tr>
+    <tr><td><strong>Balance needed</strong></td><td></td><td><strong>₦912,900</strong></td></tr>
+  </tbody>
+</table>
+<p>Add a small buffer on top, so a late change does not leave the last person on the list unpaid. If a payment fails and is returned to your balance, you can pay it again once the problem is fixed.</p>
+
+<h2>When a transfer fails, is reversed or does not arrive</h2>
+<p>Paystack's support page describes four transfer statuses:</p>
+<ul>
+  <li><strong>Pending:</strong> the initial status right after a transfer is made. It is not final and usually changes within seconds. If Paystack has trouble reaching a bank, it keeps retrying rather than failing the transfer straight away.</li>
+  <li><strong>Successful:</strong> the transfer went through.</li>
+  <li><strong>Failed:</strong> the transfer could not be completed.</li>
+  <li><strong>Reversed:</strong> the transfer was first successful but had to be returned to your balance because it could not be applied to the recipient's account.</li>
+</ul>
+<p>Flutterwave's documentation uses New, Pending, Successful and Failed, and notes that a failed transfer can be retried. Its example failure messages include an account that could not be resolved and insufficient funds.</p>
+<p>If a transfer shows as successful but the employee says the money has not arrived, Paystack lists the usual causes as an inactive bank account, an invalid account number, or a restriction on the account such as a lien or a limit. Ask the employee to check with their bank, and give them the transfer's session ID, which Paystack shows on each transfer's details page for Nigerian transfers, so the bank can trace it.</p>
+<p>A practical routine for pay day:</p>
+<ol>
+  <li>Pay early in the day, so there is time to fix problems before banks close.</li>
+  <li>Check that every transfer has settled before telling staff salaries are paid.</li>
+  <li>For any failed or reversed transfer, confirm the account details with the employee, correct them through a change request, and pay again.</li>
+  <li>Never pay the same person twice by hand while a transfer is still pending. Wait until it settles or fails.</li>
+</ol>
+
+<h2>Controls that keep salary payouts safe</h2>
+<p>Paying salaries from a balance that can send money in seconds is convenient, which is exactly why it needs controls. These are worth setting up once:</p>
+<ul>
+  <li><strong>Two-person approval.</strong> Keep self-approval switched off, so the person who prepares a run cannot also approve it.</li>
+  <li><strong>Flag pay changes above a percentage.</strong> Set this under Payroll → Settings. Runs then ask for a reason when someone's net pay moves more than your threshold.</li>
+  <li><strong>"Who sees pay".</strong> Under Payroll → Settings you can hide salaries from HR users who do not need to see them.</li>
+  <li><strong>Your provider's own controls.</strong> Paystack offers an optional setting to confirm transfers with a one-time password sent to the user who started the transfer, and a transfer approval option for transfers sent from software. Check with your provider which setting suits a connected payroll system.</li>
+  <li><strong>The audit log.</strong> Settings → Audit keeps a record of changes, which helps when you need to answer "who changed this account number, and when?".</li>
+</ul>
+<p>Whatever system you use, the same principles apply. Our step-by-step guide to <a href="how-to-run-payroll-in-nigeria.html">running payroll in Nigeria</a> covers the wider monthly process for employers who pay through their bank.</p>
+
+<h2>Payouts or a bank file: which should you use?</h2>
+<p>Payouts suits businesses that already keep money in Paystack or Flutterwave, for example because they collect customer payments there, and want salaries sent from the same balance with a name check on every account. A bank file suits businesses whose money sits in a bank account, those in countries where neither provider operates, and anyone whose bank offers bulk payments they are happy with. You can use whichever fits each company in your Rosta account; a business with one company per country might pay through Paystack in Nigeria and use a bank file elsewhere. You can read more about how Rosta handles payroll across countries on the <a href="../rosta.html">Rosta product page</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<h3>Does Rosta hold my salary money?</h3>
+<p>No. Payouts pays straight from your company's own Paystack or Flutterwave balance. You fund that balance and the money stays there until each salary is sent.</p>
+<h3>Can I pay interns and SIWES students through Payouts?</h3>
+<p>Yes, if they are in your pay run with correct bank details, they are paid the same way as other staff. If you take on students, our guide to <a href="siwes-placement.html">SIWES placements</a> explains what students expect from a placement.</p>
+<h3>What happens if the name check does not match?</h3>
+<p>Treat it as a warning. Confirm the account with the employee directly, correct their record if needed, and only then pay them. Do not pay a mismatch you cannot explain.</p>
+<h3>Which plan includes Payouts?</h3>
+<p>Payouts is part of Payroll, which is included from the Essentials plan. If you want to try it on your next pay run, you can <a href="https://blazonshotsltd.com/signup" rel="noopener" target="_blank">create a Rosta account</a> with your work email.</p>
+
+<p><em>This article explains how the rules generally work and is not tax, legal or financial advice. Confirm your situation with a qualified accountant or the relevant agency.</em></p>
