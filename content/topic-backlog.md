@@ -33,6 +33,30 @@ Rules for topic choice when a queue runs low (the publisher may add 10 more):
 
 ## Queue S — Students
 
+### Final year projects (pillar: project topics and chapter guides)
+Free help only. Topic posts give original topic ideas, each with its scope, a
+suitable method, likely data sources and difficulty; chapter guides teach
+students to write their own project. Never offer, sell or link to written
+projects, chapters or "project materials", and never imply anyone will write a
+project for the reader: Google's publisher policies don't allow paper-writing
+services on pages with ads. Link the posts to each other and to the
+chapter-by-chapter hub.
+- [ ] Computer Science Final Year Project Topics (With Scope and Methods) — kw: computer science project topics
+- [ ] Chapter-by-Chapter Guide to Writing a Final Year Project — kw: how to write final year project
+- [ ] Accounting Final Year Project Topics and Suitable Research Methods — kw: accounting project topics
+- [ ] How to Write Chapter One of a Final Year Project (Background, Problem, Objectives) — kw: how to write chapter one of a project
+- [ ] How to Write a Final Year Project Topic Proposal Your Supervisor Approves — kw: final year project proposal
+- [ ] Business Administration Final Year Project Topics — kw: business administration project topics
+- [ ] How to Write a Literature Review for Your Final Year Project (Chapter Two) — kw: how to write literature review for project
+- [ ] Economics Final Year Project Topics With Data Sources — kw: economics project topics
+- [ ] How to Write Research Methodology (Chapter Three): Population, Sample and Instruments — kw: research methodology chapter three
+- [ ] Mass Communication Final Year Project Topics — kw: mass communication project topics
+- [ ] Data Presentation and Analysis in Chapter Four: Tables, SPSS and Interpretation — kw: chapter four data analysis
+- [ ] Microbiology Final Year Project Topics — kw: microbiology project topics
+- [ ] How to Write Chapter Five: Summary, Conclusion and Recommendations — kw: how to write chapter five of a project
+- [ ] APA Referencing for Final Year Projects: Citations and Reference Lists — kw: apa referencing for project
+
+
 ### Grades & academic performance (pillar: CGPA)
 - [x] How to Calculate Your CGPA in Nigerian Universities (5-Point Scale, With Worked Examples) — kw: how to calculate cgpa — published 2026-11-17
 - [x] CGPA Classes Explained: First Class, Second Class Upper, Lower and Third Class — kw: cgpa class of degree nigeria — published 2026-11-24
@@ -44,10 +68,8 @@ Rules for topic choice when a queue runs low (the publisher may add 10 more):
 
 ### Study skills
 - [ ] How to Read for Exams When You Have Less Than Two Weeks — kw: how to read for exams fast
-- [ ] How to Write a Final Year Project Topic Proposal Your Supervisor Approves — kw: final year project proposal
 - [ ] Active Recall and Spaced Repetition for University Students: A Practical Setup — kw: active recall spaced repetition
 - [ ] How to Study With Unreliable Power and Data: An Offline-First Study System — kw: study without light nigeria
-- [ ] Chapter-by-Chapter Guide to Writing a Final Year Project — kw: how to write final year project
 - [ ] How to Answer Theory Questions That Earn Full Marks — kw: how to answer exam questions
 - [ ] Building a Study Group That Actually Improves Grades — kw: study group tips
 
