@@ -56,6 +56,24 @@ chapter-by-chapter hub.
 - [ ] How to Write Chapter Five: Summary, Conclusion and Recommendations — kw: how to write chapter five of a project
 - [ ] APA Referencing for Final Year Projects: Citations and Reference Lists — kw: apa referencing for project
 
+### Computer Science build-along tutorials (pillar: build your own project system)
+Step-by-step tutorials where the reader builds a typical final-year system
+themselves: requirements, database design, each screen or feature with the
+code explained in short <pre><code> blocks, testing and what to write about it.
+Teach, don't hand over: no downloadable "complete source code" packages, no
+offer to build anyone's project, and tell readers to adapt it to their own
+requirements and follow their department's rules on outside help. Link to the
+chapter guides (especially Chapter Three and Four) and to each other.
+- [ ] How to Design the Database for Your Final Year Project System (From ERD to Tables) — kw: database design for final year project
+- [ ] Build a Student Result Management System With PHP and MySQL, Step by Step — kw: student result management system php mysql
+- [ ] Build a Hostel Allocation System With PHP and MySQL — kw: hostel management system project
+- [ ] Build a Library Management System With Python and SQLite — kw: library management system python
+- [ ] Build an Online Course Registration System, Step by Step — kw: online course registration system project
+- [ ] Build a QR Code Attendance System for Lectures — kw: qr code attendance system project
+- [ ] Build a Secure E-Voting System for Student Elections — kw: online voting system project
+- [ ] How to Test Your Final Year Project Software and Write It Up — kw: system testing final year project
+- [ ] How to Put Your Final Year Project Online for Free So Your Supervisor Can Try It — kw: host php project online free
+
 
 ### Grades & academic performance (pillar: CGPA)
 - [x] How to Calculate Your CGPA in Nigerian Universities (5-Point Scale, With Worked Examples) — kw: how to calculate cgpa — published 2026-11-17

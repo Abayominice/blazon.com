@@ -329,3 +329,23 @@ footer a {
   .nav nav a{white-space:nowrap;font-size:14px}
   .hero h1{font-size:2rem;line-height:1.2}
 }
+
+/* Dec 2026: build requests for student businesses */
+.build-grid{grid-template-columns:repeat(4,1fr)}
+.build-request{background:var(--sky)}
+.build-form{display:grid;grid-template-columns:1fr 1fr;gap:16px 20px;max-width:860px}
+.build-form label{display:flex;flex-direction:column;gap:6px;font-weight:700;color:var(--navy);font-size:.95rem}
+.build-form .wide{grid-column:1/-1}
+.build-form input,.build-form select,.build-form textarea{font:inherit;font-weight:400;color:var(--text);padding:12px 14px;border:1px solid #cfd8e3;border-radius:12px;background:#fff;width:100%}
+.build-form input:focus,.build-form select:focus,.build-form textarea:focus{outline:3px solid rgba(11,95,255,.25);border-color:var(--blue)}
+.build-form .req{color:#b42318}
+.build-form button.btn{border:0;cursor:pointer;font:inherit;font-weight:700}
+.build-form button.btn:disabled{opacity:.7;cursor:wait}
+.build-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-note{color:var(--muted);font-size:.9rem;margin:0}
+.form-status{max-width:860px;margin:0 0 16px;font-weight:700}
+.form-status:empty{display:none}
+.form-status.ok{background:#ecfdf3;color:#05603a;border:1px solid #abefc6;padding:12px 14px;border-radius:12px}
+.form-status.bad{background:#fef3f2;color:#912018;border:1px solid #fecdca;padding:12px 14px;border-radius:12px}
+@media (max-width:900px){.build-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:720px){.build-grid{grid-template-columns:1fr}.build-form{grid-template-columns:1fr}}

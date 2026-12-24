@@ -16,6 +16,9 @@ content/topic-backlog.md  two queues: S (students) and R (payroll, HR and Rosta)
 content/rosta-reference.md  the only source of truth for Rosta features and prices
 content/drafts/       drafts waiting to publish (normally empty)
 content/published/    source drafts of published posts (record only)
+site/student-business-websites.html  paid builds for student businesses: the
+                      form posts to Rosta (/api/public/build-request), which
+                      emails each request to info@blazonshotsltd.com
 ```
 
 ## AdSense rules (do not change without the owner asking)
@@ -24,7 +27,8 @@ content/published/    source drafts of published posts (record only)
   of content pages only: home, about, services, apps (Products), rosta, team,
   blog index and every article. The template already includes it.
 - It is deliberately NOT on contact, privacy, terms, cookie-policy,
-  editorial-policy or the Google verification file. Do not add it there.
+  editorial-policy, student-business-websites (a request form) or the Google
+  verification file. Do not add it there.
 - No manual `<ins class="adsbygoogle">` ad units anywhere until the owner says
   the site is approved. After approval, Auto ads are switched on in the
   AdSense dashboard, not in code.

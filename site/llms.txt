@@ -6,6 +6,7 @@
 
 - [About](https://blazonshots.com/about.html): Who Blazonshots LTD is, our mission, and what we build.
 - [Services](https://blazonshots.com/services.html): Digital product development, student engagement platforms, and business visibility tools.
+- [Websites and apps for student businesses](https://blazonshots.com/student-business-websites.html): Request a website, online order page, booking page or startup app for a student-owned business.
 - [Rosta](https://blazonshots.com/rosta.html): HR and payroll platform for businesses, payroll bureaus and HR firms across Africa.
 - [Products](https://blazonshots.com/apps.html): Rosta and the Blazonshots student platform (in development).
 - [Editorial Team](https://blazonshots.com/team.html): Who runs the blog and how articles are produced.
