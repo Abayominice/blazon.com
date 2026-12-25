@@ -108,6 +108,12 @@ country — verify current rates from that country's official tax authority.)
   requests, Recruitment, Performance, Documents, own domain.
 - **Enterprise** ₦2,900 (min ₦29,000): adds Assets, API access, webhooks,
   report builder.
+- **Volume discount on the monthly plans** (applied automatically on every
+  invoice, graduated like tax bands so a bill never jumps): the first 500
+  active employees are full price; employees 501 to 1,000 are 5% off; 1,001 to
+  1,500 10% off; 1,501 to 2,000 15% off; 2,001 to 2,500 20% off; every employee
+  above 2,500 25% off. Example: 2,000 active employees on Essentials pay
+  ₦3,145,000 a month instead of ₦3,400,000.
 - **White-label licences** (the main offer for HR firms, payroll bureaus,
   accountants and larger companies): a one-time fee, instead of a monthly one,
   for Rosta customised to the buyer's taste under their own name, logo,
@@ -125,8 +131,16 @@ country — verify current rates from that country's official tax authority.)
     days ₦100,000 each. Hosting from year two ₦900,000 a year.
   - Live after the first instalment (or once a payment in full is in). Set-up
     under their brand and data move included; the first year of hosting and
-    maintenance is included (servers, database, backups, email, security and
-    tax-rule updates; up to about 1,000 staff). Prices before VAT.
+    maintenance is included whatever the size (servers, database, backups,
+    email, security and tax-rule updates). Prices before VAT.
+  - No staff limit on either licence. From year two the yearly hosting base
+    covers up to 1,000 staff, and each further 1,000 staff (or part) adds 25% of
+    the base (₦150,000 for Standard, ₦225,000 for Custom), worked out
+    automatically from the staff on the platform when each year is invoiced.
+  - Rosta can be customised to a buyer's internal infrastructure (connected to
+    their bank, ERP or accounting software, set up around their approval flows,
+    pay elements and reports); that build work is the Custom licence's working
+    days. API keys and signed webhooks come with every licence.
   - Other countries: the naira price × the country's price factor, shown on
     https://blazonshotsltd.com/white-label for each country.
   - The monthly own-platform and reseller plans are no longer offered (existing
