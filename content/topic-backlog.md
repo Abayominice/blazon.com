@@ -41,7 +41,7 @@ projects, chapters or "project materials", and never imply anyone will write a
 project for the reader: Google's publisher policies don't allow paper-writing
 services on pages with ads. Link the posts to each other and to the
 chapter-by-chapter hub.
-- [ ] Computer Science Final Year Project Topics (With Scope and Methods) — kw: computer science project topics
+- [x] Computer Science Final Year Project Topics (With Scope and Methods) — kw: computer science project topics — published 2026-12-25
 - [ ] Chapter-by-Chapter Guide to Writing a Final Year Project — kw: how to write final year project
 - [ ] Accounting Final Year Project Topics and Suitable Research Methods — kw: accounting project topics
 - [ ] How to Write Chapter One of a Final Year Project (Background, Problem, Objectives) — kw: how to write chapter one of a project
@@ -128,7 +128,7 @@ pension or statutory figure must be verified against an official source.)
 - [x] How to Run Payroll in Ghana: PAYE and SSNIT Explained — kw: payroll in ghana — published 2026-12-04
 - [x] Pension Contributions in Nigeria: Employer and Employee Rates Explained — kw: pension contribution nigeria — published 2026-12-08
 - [x] Paying Salaries Straight From Paystack or Flutterwave With Rosta Payouts — kw: pay salaries with paystack — published 2026-12-22
-- [ ] NHF, NSITF and ITF: What Nigerian Employers Must Remit and When — kw: nhf nsitf itf remittance
+- [x] NHF, NSITF and ITF: What Nigerian Employers Must Remit and When — kw: nhf nsitf itf remittance — published 2026-12-25
 - [ ] How to Run Payroll in Kenya: PAYE, NSSF, SHIF and the Housing Levy — kw: payroll in kenya
 - [ ] Tracking Every Remittance and Deadline in Rosta — kw: payroll remittance tracking
 - [ ] Gross to Net: How to Make a Salary Offer Your Candidate Understands — kw: gross to net salary nigeria

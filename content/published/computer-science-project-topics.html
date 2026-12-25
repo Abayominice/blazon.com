@@ -1,0 +1,117 @@
+<!--meta
+{
+  "slug": "computer-science-project-topics",
+  "title": "Computer Science Project Topics With Scope and Methods",
+  "description": "15 original computer science final year project topics, each with a realistic scope, a suitable method, data sources and difficulty, plus how to narrow your own.",
+  "category": "Study Skills",
+  "card_summary": "Fifteen original computer science project ideas for Nigerian final year students, each with its scope, method, data and difficulty, and a simple test for choosing one you can finish.",
+  "related": ["how-to-write-siwes-report", "choosing-a-tech-stack-for-a-student-app", "data-privacy-mistakes-campus-app-builders-make"]
+}
+-->
+<p class="lead">A good computer science final year project topic names a specific problem, a specific group of users and a system you can build, test and write up in one or two semesters. Below are 15 original topic ideas for Nigerian universities and polytechnics, each with a realistic scope, a suitable method, likely data sources and an honest difficulty rating, followed by a simple test for narrowing any idea into a topic your supervisor will approve. Use them as starting points: adapt the wording, the users and the features to your own department, and follow your department's rules on topic approval and outside help.</p>
+
+<h2>What makes a computer science project topic good?</h2>
+<p>Most topic lists online give you a bare title, such as "Design and implementation of a hostel management system", and nothing else. The title is the easy part. What supervisors actually judge, and what decides whether you finish on time, is everything behind it:</p>
+<ul>
+<li><strong>A real problem.</strong> Something that happens now, in a place you can describe: queues at the bursary, lost attendance sheets, results computed in spreadsheets that break.</li>
+<li><strong>A clear user.</strong> Students of one faculty, the staff of one clinic, traders in one market. "Everyone" is not a user group.</li>
+<li><strong>A buildable scope.</strong> Three to six core features you can complete and test, not a national platform.</li>
+<li><strong>A way to evaluate it.</strong> Test cases, a usability survey, accuracy figures for a model, or timing comparisons. Chapter Four needs something to present.</li>
+<li><strong>Data you can actually get.</strong> If the project needs records you have no permission to see, it will stall.</li>
+</ul>
+<p>The topics below are written with those five points in mind. Each one is phrased as a working title; your final title should name your own case study, for example "...: a case study of the Faculty of Science, University of X".</p>
+
+<h2>Quick comparison of the 15 topics</h2>
+<table>
+<thead><tr><th>#</th><th>Working topic</th><th>Main method</th><th>Difficulty</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Offline-first lecture attendance system using QR codes</td><td>Software development (web or mobile)</td><td>Moderate</td></tr>
+<tr><td>2</td><td>Departmental result computation and transcript system</td><td>Software development, database design</td><td>Moderate</td></tr>
+<tr><td>3</td><td>Hostel space allocation with fair-priority rules</td><td>Software development, rule-based logic</td><td>Moderate</td></tr>
+<tr><td>4</td><td>Course registration clash detector</td><td>Algorithm design, software development</td><td>Moderate</td></tr>
+<tr><td>5</td><td>SMS/USSD-style fault reporting for campus facilities</td><td>Software development, simulation</td><td>Moderate</td></tr>
+<tr><td>6</td><td>Lost-and-found matching platform for a campus</td><td>Software development, text matching</td><td>Easy to moderate</td></tr>
+<tr><td>7</td><td>Predicting students at risk of a low CGPA</td><td>Machine learning (classification)</td><td>Hard</td></tr>
+<tr><td>8</td><td>Spam and scam message classifier for student WhatsApp-style messages</td><td>Natural language processing</td><td>Hard</td></tr>
+<tr><td>9</td><td>Yoruba, Igbo or Hausa text sentiment classifier</td><td>NLP, dataset building</td><td>Hard</td></tr>
+<tr><td>10</td><td>Inventory and sales tracker for small shops with intermittent internet</td><td>Software development, offline sync</td><td>Moderate</td></tr>
+<tr><td>11</td><td>Clinic appointment and queue management system</td><td>Software development, queue modelling</td><td>Moderate</td></tr>
+<tr><td>12</td><td>Password strength and breach-awareness tool for students</td><td>Security, usability study</td><td>Moderate</td></tr>
+<tr><td>13</td><td>Role-based access control audit for a school records system</td><td>Security analysis, prototype</td><td>Moderate to hard</td></tr>
+<tr><td>14</td><td>Comparing image compression settings for low-bandwidth web pages</td><td>Experimental comparison</td><td>Moderate</td></tr>
+<tr><td>15</td><td>Timetable generator using a genetic algorithm or constraint solver</td><td>Optimisation, algorithm design</td><td>Hard</td></tr>
+</tbody>
+</table>
+
+<h2>Software systems topics (design and implementation)</h2>
+<p>These are the classic "design and implementation" projects. They suit students who are comfortable building a working system and want a predictable Chapter Three and Four: requirements, design diagrams, implementation, testing.</p>
+<h3>1. Offline-first lecture attendance system using QR codes</h3>
+<p><strong>Scope:</strong> a lecturer generates a QR code for each class session; students scan it with their phones; attendance is stored on the device when there is no network and synced later. Include a lecturer report showing each student's attendance percentage. <strong>Method:</strong> software development with a web app or Android app and a small backend. <strong>Data:</strong> test data you create, plus a short trial with one class (with the lecturer's permission). <strong>Why it works:</strong> it answers a real problem (paper sheets, proxy signing) and gives you something measurable: sync success rate and time saved per class. Add a simple check against proxy scanning, such as a code that changes every 30 seconds.</p>
+<h3>2. Departmental result computation and transcript system</h3>
+<p><strong>Scope:</strong> enter course scores, convert them to grades and grade points, compute GPA and CGPA, and print a semester result sheet and a student transcript. <strong>Method:</strong> database design and software development. <strong>Data:</strong> dummy records shaped like real ones; never use real students' results without written permission. <strong>Tip:</strong> the grading scale must match your institution's handbook, so cite it. Our guide to <a href="how-to-calculate-cgpa-nigerian-universities.html">calculating CGPA on the 5-point scale</a> shows the arithmetic you will be implementing, and <a href="carry-over-cgpa.html">how carry-overs affect CGPA</a> covers an edge case examiners like to test.</p>
+<h3>3. Hostel space allocation with fair-priority rules</h3>
+<p><strong>Scope:</strong> students apply online; the system allocates bed spaces using published rules (for example final-year and first-year priority, special needs, first come first served within each group) and produces an allocation list with reasons. <strong>Method:</strong> software development with rule-based allocation logic. <strong>Data:</strong> sample applications you generate. <strong>What makes it stronger than the usual hostel project:</strong> an audit trail showing why each student got, or did not get, a space.</p>
+<h3>4. Course registration clash detector</h3>
+<p><strong>Scope:</strong> given a timetable and a student's chosen courses, detect lecture and exam clashes and suggest alternatives. <strong>Method:</strong> algorithm design (interval overlap checking) plus a simple interface. <strong>Data:</strong> a past departmental timetable, which is usually public on notice boards. <strong>Evaluation:</strong> test cases with known clashes, and timing as the number of courses grows.</p>
+<h3>5. Fault reporting system for campus facilities</h3>
+<p><strong>Scope:</strong> students report broken fans, leaking pipes or power faults by web form or a menu-style SMS interface; the works department sees a dashboard of open faults by location and age. <strong>Method:</strong> software development; the SMS or USSD part can be simulated if you cannot get a live short code, and you should say so honestly in your limitations. <strong>Evaluation:</strong> average time from report to resolution during a trial, if the department agrees to use it.</p>
+<h3>6. Lost-and-found matching platform</h3>
+<p><strong>Scope:</strong> people post lost or found items with a description, location and date; the system suggests likely matches. <strong>Method:</strong> software development with simple text matching (keywords or similarity scores). <strong>Difficulty:</strong> the easiest on this list, so supervisors may ask you to add something, such as a matching score you evaluate against test cases.</p>
+
+<h2>Machine learning and data topics</h2>
+<p>These projects impress when they are done properly and disappoint when the data is thin. Before you choose one, confirm you can get enough labelled data, and plan to spend a large share of your time cleaning it.</p>
+<h3>7. Predicting students at risk of a low CGPA</h3>
+<p><strong>Scope:</strong> train a classifier (for example logistic regression or a decision tree) to flag students likely to fall below a CGPA threshold, using features such as first-semester grades and attendance. <strong>Method:</strong> machine learning with a train/test split and metrics such as accuracy, precision and recall. <strong>Data:</strong> this is the hard part. You would need anonymised records released with the department's written approval, or a public education dataset as a substitute. <strong>Ethics:</strong> discuss how a wrong prediction could harm a student, and treat the output as a prompt for advising, not a label.</p>
+<h3>8. Scam message classifier</h3>
+<p><strong>Scope:</strong> classify short messages as normal, spam or likely scam (fake jobs, fake scholarships, "double your money" offers). <strong>Method:</strong> natural language processing with a baseline such as Naive Bayes, compared against one stronger model. <strong>Data:</strong> public SMS spam datasets plus messages volunteers donate with personal details removed. <strong>Why it matters:</strong> student-targeted scams are common, and the project has an obvious real-world use.</p>
+<h3>9. Sentiment classifier for a Nigerian language</h3>
+<p><strong>Scope:</strong> classify short texts in Yoruba, Igbo, Hausa or Nigerian Pidgin as positive, negative or neutral. <strong>Method:</strong> dataset building, annotation by at least two people, and a model comparison. <strong>Data:</strong> check for existing open datasets before collecting your own, and cite them properly. <strong>Difficulty:</strong> hard, but original; the annotation guide you write is itself a contribution.</p>
+
+<h2>Systems for small businesses and services</h2>
+<h3>10. Inventory and sales tracker for shops with intermittent internet</h3>
+<p><strong>Scope:</strong> a phone-friendly app for a small shop to record stock, sales and low-stock alerts, working fully offline and syncing when data is available. <strong>Method:</strong> software development with local storage and conflict handling. <strong>Evaluation:</strong> a week's trial with one shop owner and a short usability questionnaire. Designing for unreliable power and data is a theme worth reading about first; see our piece on <a href="designing-campus-apps-for-real-world-conditions.html">designing apps for real-world conditions</a>.</p>
+<h3>11. Clinic appointment and queue management system</h3>
+<p><strong>Scope:</strong> patients book a slot or join a virtual queue; staff see the day's list; patients get an estimated waiting time. Keep it to booking and queueing: do not build anything that gives medical advice. <strong>Method:</strong> software development, with a simple queue model to estimate waiting time. <strong>Data:</strong> sample schedules; real patient data is sensitive and should not be used.</p>
+
+<h2>Security and networking topics</h2>
+<h3>12. Password strength and breach-awareness tool</h3>
+<p><strong>Scope:</strong> a tool that rates password strength, explains why, and teaches safer habits; evaluate whether students change their behaviour after using it. <strong>Method:</strong> software development plus a before-and-after survey. <strong>Rule:</strong> never collect or store anyone's real passwords, even in testing.</p>
+<h3>13. Access control audit for a school records system</h3>
+<p><strong>Scope:</strong> design a role-based access model (student, lecturer, exams officer, head of department) for a records system, build a prototype that enforces it, and test it against a list of misuse cases. <strong>Method:</strong> security analysis and prototyping. <strong>Rule:</strong> test only your own prototype. Probing a live university portal without written permission is not research and can get you into serious trouble.</p>
+<h3>14. Image compression for low-bandwidth web pages</h3>
+<p><strong>Scope:</strong> compare image formats and quality settings by file size, load time on a throttled connection and perceived quality rated by volunteers. <strong>Method:</strong> experimental comparison with a clear procedure. <strong>Why it fits Nigeria:</strong> data costs make page weight matter to real users.</p>
+<h3>15. Timetable generator</h3>
+<p><strong>Scope:</strong> generate a clash-free lecture timetable for one department from courses, lecturers, rooms and time slots. <strong>Method:</strong> a genetic algorithm or a constraint solver, compared with a simple greedy approach. <strong>Evaluation:</strong> number of hard-constraint violations, soft-constraint score and running time. Hard, but a strong choice if you enjoy algorithms.</p>
+
+<h2>How to narrow any idea into an approvable topic</h2>
+<p>Whether you take an idea from this list or bring your own, run it through these steps before you submit it:</p>
+<ol>
+<li><strong>Write the problem in one sentence.</strong> "Attendance in 200-level lectures is taken on paper and is easy to falsify." If you cannot, the topic is too vague.</li>
+<li><strong>Name the case study.</strong> One department, one clinic, one market.</li>
+<li><strong>List three to six features</strong> and cross out anything you could not build and test in the time left.</li>
+<li><strong>Decide how you will evaluate it.</strong> Test cases, a survey, accuracy metrics or timing. Write the evaluation down now.</li>
+<li><strong>Check the data.</strong> Who owns it, and will they give written permission? If personal data is involved, read the basics of the <a href="https://ndpc.gov.ng" rel="noopener" target="_blank">Nigeria Data Protection Commission</a>'s guidance and plan to anonymise.</li>
+<li><strong>Pick tools you can finish with.</strong> A familiar stack beats a fashionable one. Our guide to <a href="choosing-a-tech-stack-for-a-student-app.html">choosing a tech stack for a student app</a> applies directly.</li>
+<li><strong>Search your department's past projects.</strong> Many university repositories list them. If your exact title has been done, change the case study, add a feature or compare approaches.</li>
+</ol>
+<p>Many students find their topic during industrial training: a process they watched staff struggle with during SIWES can become a strong, well-documented project. If you have just finished your placement, look back through your <a href="how-to-write-siwes-report.html">SIWES report</a> for ideas.</p>
+
+<h2>Mistakes that sink computer science projects</h2>
+<ul>
+<li><strong>Scope too big.</strong> "A complete e-learning platform for Nigerian universities" cannot be finished. "A quiz and feedback module for one course" can.</li>
+<li><strong>No evaluation plan.</strong> A system that "works" is not a result. Chapter Four needs numbers or findings.</li>
+<li><strong>Copying an online project.</strong> Supervisors recognise recycled projects, and buying or copying one breaks your institution's academic rules. Build and write your own.</li>
+<li><strong>Using real personal data carelessly.</strong> Use dummy data unless you have written permission, and say how you protected it. Our article on <a href="data-privacy-mistakes-campus-app-builders-make.html">data privacy mistakes</a> lists the common ones.</li>
+<li><strong>Leaving documentation to the end.</strong> Keep a project log from week one: decisions, problems, test results. It makes Chapters Three and Four much easier to write.</li>
+<li><strong>No backups.</strong> Keep your code in a Git repository and your report in at least two places. A stolen laptop in the last month is a common disaster.</li>
+</ul>
+
+<h2>Frequently asked questions</h2>
+<h3>What is the easiest computer science project topic?</h3>
+<p>Straightforward information systems, such as a lost-and-found platform or a simple booking system, are the easiest to build. They are also the most common, so supervisors may ask you to add an evaluation or an extra feature that makes the work your own.</p>
+<h3>Is a machine learning project better than a software project?</h3>
+<p>Not automatically. A machine learning project is only as good as its data, and many fail because the student cannot get enough labelled records. A well-scoped, well-tested software project usually scores better than a weak model.</p>
+<h3>How many features should my project have?</h3>
+<p>Three to six core features that you fully build and test is a sensible range for an undergraduate project. Your supervisor and department guidelines have the final say, so agree the feature list early.</p>
+<h3>Can I use the same topic as someone in a past year?</h3>
+<p>Some departments allow a familiar system type if your case study, features or approach are clearly different; others do not. Check your department's rules and show your supervisor what is new about your version.</p>

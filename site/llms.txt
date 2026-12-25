@@ -16,6 +16,8 @@
 
 Original, practical articles on student technology, campus app development, and digital trust and safety. See the [Editorial Policy](https://blazonshots.com/editorial-policy.html) for how content is produced and reviewed.
 
+- [NHF, NSITF and ITF: What Nigerian Employers Must Remit](https://blazonshots.com/blog/nhf-nsitf-itf-remittance.html)
+- [Computer Science Project Topics With Scope and Methods](https://blazonshots.com/blog/computer-science-project-topics.html)
 - [How to Pay Salaries From Paystack or Flutterwave With Rosta](https://blazonshots.com/blog/pay-salaries-with-paystack-flutterwave-rosta.html)
 - [What Carry-Overs Do to Your CGPA (and How to Clear Them Fast)](https://blazonshots.com/blog/carry-over-cgpa.html)
 - [Pension Contributions in Nigeria: Employer and Employee Rates](https://blazonshots.com/blog/pension-contribution-nigeria.html)
