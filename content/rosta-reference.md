@@ -141,6 +141,14 @@ country — verify current rates from that country's official tax authority.)
     their bank, ERP or accounting software, set up around their approval flows,
     pay elements and reports); that build work is the Custom licence's working
     days. API keys and signed webhooks come with every licence.
+  - **Founding offer** (at the time of writing): the first 5 Standard licences paid
+    get 5 working days of custom work free (worth ₦500,000 at the ₦100,000 day
+    rate), used within 12 months of go-live. The white-label page shows how many
+    places are left; once they're gone the offer ends. Never state a number left.
+  - **Rent to own:** what a business pays on a monthly plan in its first 12 months
+    (before VAT) counts towards a Standard licence if it upgrades, from
+    Settings → Billing ("Own Rosta instead"). The credit only reduces the licence
+    fee; it is never paid out or refunded and doesn't apply to hosting.
   - Other countries: the naira price × the country's price factor, shown on
     https://blazonshotsltd.com/white-label for each country.
   - The monthly own-platform and reseller plans are no longer offered (existing
