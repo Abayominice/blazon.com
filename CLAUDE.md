@@ -94,7 +94,7 @@ blocked, still publish the other.
      invent features, screens, integrations, prices, customers, testimonials
      or results. Rosta mobile apps are not in app stores yet.
    - Quote prices only with "at the time of writing" and a link to
-     https://blazonshotsltd.com/pricing.
+     https://www.blazonshotsltd.com/pricing.
    - Verify every tax band, rate, relief, contribution percentage, deadline
      and agency name against official sources (Nigeria Revenue Service, the
      relevant State Internal Revenue Service, PenCom, NSITF, ITF, FMBN, and
@@ -119,7 +119,7 @@ blocked, still publish the other.
      end, linking `../rosta.html`.
    - "Rosta Guides" articles are step-by-step and honest about plan limits
      (say which plan includes the module). Link `../rosta.html` and
-     `https://blazonshotsltd.com/signup` once each.
+     `https://www.blazonshotsltd.com/signup` once each.
    - Link Queue R articles to each other and, where it fits, to student
      articles (for example a payslip or SIWES article), and vice versa.
 

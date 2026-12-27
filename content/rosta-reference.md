@@ -1,8 +1,8 @@
 # Rosta — product reference for blog articles
 
 Rosta is the HR and payroll platform built by Blazonshots LTD. It runs at
-https://blazonshotsltd.com (sign-up: https://blazonshotsltd.com/signup,
-pricing: https://blazonshotsltd.com/pricing). On blazonshots.com its product
+https://www.blazonshotsltd.com (sign-up: https://www.blazonshotsltd.com/signup,
+pricing: https://www.blazonshotsltd.com/pricing). On blazonshots.com its product
 page is `site/rosta.html`.
 
 **Rule for every Rosta article:** describe only what is in this file. Screen
@@ -150,7 +150,7 @@ country — verify current rates from that country's official tax authority.)
     Settings → Billing ("Own Rosta instead"). The credit only reduces the licence
     fee; it is never paid out or refunded and doesn't apply to hosting.
   - Other countries: the naira price × the country's price factor, shown on
-    https://blazonshotsltd.com/white-label for each country.
+    https://www.blazonshotsltd.com/white-label for each country.
   - The monthly own-platform and reseller plans are no longer offered (existing
     subscribers keep theirs).
 - Nigeria's 2026 PAYE calculation was signed off by a chartered accountant.
