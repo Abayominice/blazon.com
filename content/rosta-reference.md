@@ -114,6 +114,20 @@ country — verify current rates from that country's official tax authority.)
   1,500 10% off; 1,501 to 2,000 15% off; 2,001 to 2,500 20% off; every employee
   above 2,500 25% off. Example: 2,000 active employees on Essentials pay
   ₦3,145,000 a month instead of ₦3,400,000.
+- **Recruitment with AI add-on** ₦15,000 a month, for plans without Recruitment
+  (Essentials): any number of job posts, AI CV screening and AI job descriptions.
+- **AI (at the time of writing):** free AI (AI CV screening, AI job descriptions
+  and the AI check on pay runs) comes with Professional, Enterprise, every
+  white-label licence and the Recruitment add-on, up to 25 AI actions a day for
+  each company. **AI Plus** is an optional add-on at ₦25,000 a month on any
+  monthly plan (₦300,000 a year on a licence): up to 300 AI actions a day, a
+  backup AI service when the main one is busy, and **payroll autopilot**. With
+  autopilot on, on the day of the month the company chooses, Rosta creates that
+  month's regular pay run with everyone employed, brings in the month's changes,
+  calculates it, checks it with AI and sends it to the approvers (or tells the
+  payroll officers what needs fixing first). It never approves a pay run or pays
+  anyone. Autopilot is switched on in Payroll → Settings; AI Plus is added from
+  Settings → Billing.
 - **White-label licences** (the main offer for HR firms, payroll bureaus,
   accountants and larger companies): a one-time fee, instead of a monthly one,
   for Rosta customised to the buyer's taste under their own name, logo,
@@ -124,19 +138,26 @@ country — verify current rates from that country's official tax authority.)
   code and can't copy, resell or run the platform anywhere else: never write
   that the buyer gets the code, owns Rosta or gets exclusivity.
   - **Standard licence** ₦2,000,000 one-off, or 8 monthly instalments of
-    ₦250,000 with no interest. Hosting from year two ₦600,000 a year.
+    ₦250,000 with no interest. Hosting from year two from ₦600,000 a year,
+    priced by size band (below).
   - **Custom licence** from ₦4,800,000 (8 × ₦600,000): Standard plus up to 30
     working days of custom features (integrations, approval flows, reports,
     modules, a branded mobile app under the buyer's own store accounts); extra
-    days ₦100,000 each. Hosting from year two ₦900,000 a year.
+    days ₦100,000 each. Hosting from year two from ₦900,000 a year, by size band.
   - Live after the first instalment (or once a payment in full is in). Set-up
     under their brand and data move included; the first year of hosting and
     maintenance is included whatever the size (servers, database, backups,
     email, security and tax-rule updates). Prices before VAT.
-  - No staff limit on either licence. From year two the yearly hosting base
-    covers up to 1,000 staff, and each further 1,000 staff (or part) adds 25% of
-    the base (₦150,000 for Standard, ₦225,000 for Custom), worked out
-    automatically from the staff on the platform when each year is invoiced.
+  - No staff limit on either licence. From year two, hosting is priced by size
+    band: the staff on the platform (everyone not marked as left, across all
+    its companies and clients) when each year is invoiced, worked out
+    automatically. Standard: up to 100 staff ₦600,000 a year; 101 to 250
+    ₦1,200,000; 251 to 500 ₦2,000,000; 501 to 1,000 ₦3,500,000; each further
+    1,000 staff (or part) adds ₦2,500,000. Custom: ₦900,000; ₦1,800,000;
+    ₦3,000,000; ₦5,250,000; each further 1,000 adds ₦3,750,000.
+  - AI: free AI is included in every licence (daily limit). AI Plus is optional
+    at ₦300,000 a year (before VAT), paid on the licence and renewed yearly
+    until switched off.
   - Rosta can be customised to a buyer's internal infrastructure (connected to
     their bank, ERP or accounting software, set up around their approval flows,
     pay elements and reports); that build work is the Custom licence's working
