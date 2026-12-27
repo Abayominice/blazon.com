@@ -116,10 +116,11 @@ country — verify current rates from that country's official tax authority.)
   ₦3,145,000 a month instead of ₦3,400,000.
 - **Recruitment with AI add-on** ₦15,000 a month, for plans without Recruitment
   (Essentials): any number of job posts, AI CV screening and AI job descriptions.
-- **AI (at the time of writing):** free AI (AI CV screening, AI job descriptions
-  and the AI check on pay runs) comes with Professional, Enterprise, every
-  white-label licence and the Recruitment add-on, up to 25 AI actions a day for
-  each company. **AI Plus** is an optional add-on at ₦25,000 a month on any
+- **AI (at the time of writing):** free AI comes with every plan and every
+  white-label licence, up to 25 AI actions a day for each company: the AI check
+  on pay runs on every plan (Essentials included), and AI CV screening and AI
+  job descriptions wherever Recruitment is included (Professional, Enterprise,
+  licences, or Essentials with the Recruitment add-on). **AI Plus** is an optional add-on at ₦25,000 a month on any
   monthly plan (₦300,000 a year on a licence): up to 300 AI actions a day, a
   backup AI service when the main one is busy, and **payroll autopilot**. With
   autopilot on, on the day of the month the company chooses, Rosta creates that
