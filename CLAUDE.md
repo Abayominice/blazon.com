@@ -19,6 +19,10 @@ content/published/    source drafts of published posts (record only)
 site/write-for-us.html  sponsored content / guest post page (no AdSense loader)
 scripts/insert_sponsored_link.py  adds one labelled paid link to an existing post
 content/sponsored-log.md  record of every sponsored article and paid link
+site/order.html       private (noindex) order page for partners with a code
+netlify/functions/order.mjs  prices orders and creates Paystack invoices
+                      (AB Tech Solutions account); prices live in PRICES there;
+                      needs Netlify env vars PAYSTACK_SECRET_KEY and PARTNER_CODES
 site/student-business-websites.html  paid builds for student businesses: the
                       form posts to Rosta (/api/public/build-request), which
                       emails each request to info@blazonshotsltd.com
@@ -30,8 +34,8 @@ site/student-business-websites.html  paid builds for student businesses: the
   of content pages only: home, about, services, apps (Products), rosta, team,
   blog index and every article. The template already includes it.
 - It is deliberately NOT on contact, privacy, terms, cookie-policy,
-  editorial-policy, student-business-websites (a request form), write-for-us
-  or the Google
+  editorial-policy, student-business-websites (a request form), write-for-us,
+  order or the Google
   verification file. Do not add it there.
 - No manual `<ins class="adsbygoogle">` ad units anywhere until the owner says
   the site is approved. After approval, Auto ads are switched on in the
@@ -206,6 +210,10 @@ Sponsored work happens only when the owner asks in chat for a paid order.
   script labels it Sponsored, adds the disclosure note, marks the sponsor
   link `rel="sponsored"`, allows only one sponsor link, and keeps it off the
   homepage's latest articles. Log it in `content/sponsored-log.md`.
+- Paid orders arrive as paid Paystack invoices (the owner gets Paystack's
+  payment email; the invoice lines hold type, topic, anchor and target URL).
+  Publish only orders the owner confirms are paid. Never add site/order.html
+  to the sitemap, llms.txt or navigation, and keep its noindex tag.
 - **Link insertion:** `python3 scripts/insert_sponsored_link.py <slug>
   --phrase "exact words" --url https://... --sponsor "Name"`. It refuses
   payroll/tax/Rosta articles and articles that already carry a paid link, and

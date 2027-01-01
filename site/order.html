@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order Sponsored Content | Blazonshots LTD</title>
+  <meta name="description" content="Order page for approved Blazonshots partners: submit sponsored articles and link insertions and receive a Paystack invoice automatically." />
+  <meta name="robots" content="noindex, nofollow" />
+  <link rel="canonical" href="https://blazonshots.com/order.html" />
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="favicon-16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Blazonshots LTD" />
+  <meta property="og:title" content="Order Sponsored Content | Blazonshots LTD" />
+  <meta property="og:description" content="Order page for approved Blazonshots partners: submit sponsored articles and link insertions and receive a Paystack invoice automatically." />
+  <meta property="og:url" content="https://blazonshots.com/order.html" />
+  <meta property="og:image" content="https://blazonshots.com/assets/img/og-default.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Order Sponsored Content | Blazonshots LTD" />
+  <meta name="twitter:description" content="Order page for approved Blazonshots partners: submit sponsored articles and link insertions and receive a Paystack invoice automatically." />
+  <meta name="twitter:image" content="https://blazonshots.com/assets/img/og-default.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="logo" href="index.html">Blazon<span>shots</span> LTD</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="blog.html">Blog</a>
+      <a href="rosta.html">Rosta</a>
+      <a href="apps.html">Products</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="page-hero"><div class="container"><h1>Order Sponsored Content</h1><p class="section-lead">For approved partners with a Blazonshots partner code. Submit your order and we email you an invoice straight away.</p></div></section>
+<section>
+  <div class="container content">
+    <p>No partner code yet? Read our <a href="write-for-us.html">guidelines</a> and email <a href="mailto:info@blazonshotsltd.com?subject=Partner%20code%20request">info@blazonshotsltd.com</a>.</p>
+    <form id="order-form" novalidate>
+      <p><label for="code"><strong>Partner code</strong></label><br><input id="code" name="code" required autocomplete="off" style="width:100%;max-width:320px;padding:10px;text-transform:uppercase"></p>
+      <div style="position:absolute;left:-9999px" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <div id="items"></div>
+      <p><button type="button" class="btn light" id="add-item">+ Add another item</button></p>
+      <p><label for="notes"><strong>Notes (optional)</strong></label><br><textarea id="notes" name="notes" rows="3" style="width:100%;padding:10px"></textarea></p>
+      <p><label><input type="checkbox" id="agree" required> I agree that every sponsored article is labelled Sponsored, every paid link carries rel="sponsored", and the <a href="write-for-us.html">guidelines and restricted topics</a> apply.</label></p>
+      <p><button type="submit" class="btn" id="submit">Submit order and get invoice</button></p>
+      <div id="result" role="status" aria-live="polite"></div>
+    </form>
+    <h2>What happens next</h2>
+    <ol>
+      <li>Paystack emails an invoice to the address registered with your partner code.</li>
+      <li>Pay online by card, bank transfer or USSD. Payments are collected by <strong>AB Tech Solutions</strong>, Blazonshots LTD's payment collection account, so that name appears at checkout and on your receipt.</li>
+      <li>Send the article content to <a href="mailto:info@blazonshotsltd.com">info@blazonshotsltd.com</a> if you are supplying it.</li>
+      <li>We publish within 3 to 5 working days of payment and final content, and email you the live links.</li>
+    </ol>
+    <p>Unpaid invoices expire after their due date. Orders that break our guidelines are refunded and not published.</p>
+  </div>
+</section>
+<template id="item-tpl">
+  <fieldset class="card" style="margin:0 0 16px;padding:16px">
+    <legend><strong>Item <span class="n"></span></strong> <button type="button" class="remove" style="margin-left:8px">Remove</button></legend>
+    <p><label>Type<br><select name="type" required style="width:100%;padding:10px">
+      <option value="">Choose…</option>
+      <option value="article_supplied">Sponsored article (I supply the content)</option>
+      <option value="article_written">Sponsored article (Blazonshots writes it)</option>
+      <option value="link_insertion">Link insertion in an existing article</option>
+    </select></label></p>
+    <p><label>Target URL (https://)<br><input name="target_url" type="url" required style="width:100%;padding:10px"></label></p>
+    <p><label>Anchor text<br><input name="anchor" required style="width:100%;padding:10px"></label></p>
+    <p><label>Topic, or the blazonshots.com article you want the link in<br><input name="topic" required style="width:100%;padding:10px"></label></p>
+  </fieldset>
+</template>
+<script>
+(function(){
+  var items=document.getElementById('items'),tpl=document.getElementById('item-tpl');
+  function renumber(){Array.prototype.forEach.call(items.children,function(f,i){f.querySelector('.n').textContent=i+1;f.querySelector('.remove').style.display=items.children.length>1?'':'none';});}
+  function add(){var f=tpl.content.firstElementChild.cloneNode(true);f.querySelector('.remove').onclick=function(){f.remove();renumber();};items.appendChild(f);renumber();}
+  document.getElementById('add-item').onclick=add; add();
+  var form=document.getElementById('order-form'),out=document.getElementById('result'),btn=document.getElementById('submit');
+  function show(msg,ok){out.className=ok?'sponsored-note':'sponsored-note';out.innerHTML=msg;}
+  function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  form.onsubmit=function(e){
+    e.preventDefault();
+    if(!document.getElementById('agree').checked){show('Please tick the agreement box.');return;}
+    var data={code:form.code.value,website:form.website.value,notes:form.notes.value,items:[]};
+    Array.prototype.forEach.call(items.children,function(f){data.items.push({type:f.querySelector('[name=type]').value,target_url:f.querySelector('[name=target_url]').value,anchor:f.querySelector('[name=anchor]').value,topic:f.querySelector('[name=topic]').value});});
+    btn.disabled=true;btn.textContent='Creating your invoice…';
+    fetch('/.netlify/functions/order',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)})
+      .then(function(r){return r.json();})
+      .then(function(r){
+        if(r.ok){show('<strong>Invoice sent.</strong> We emailed an invoice for ₦'+Number(r.total||0).toLocaleString('en-NG')+(r.discount?' (including a ₦'+Number(r.discount).toLocaleString('en-NG')+' volume discount)':'')+' to '+esc(r.email||'your registered email')+'. Pay it online to confirm your order.',true);form.reset();items.innerHTML='';add();}
+        else{show('<strong>Please fix:</strong><br>'+esc((r.errors||[r.error||'Something went wrong.']).join(' ')).replace(/\. /g,'.<br>'));}
+      })
+      .catch(function(){show('Network problem. Please try again, or email info@blazonshotsltd.com.');})
+      .finally(function(){btn.disabled=false;btn.textContent='Submit order and get invoice';});
+  };
+})();
+</script>
+</main>
+
+<footer>
+  <div class="container footer-row">
+    <div>
+      <div>© 2026 Blazonshots LTD (RC 6906604). All rights reserved.</div>
+      <div class="footer-address">Suite 1, 2nd Floor, Milaco Plaza, 123–125 Ago Palace Way, Cement Bus Stop, Oshodi-Isolo, Lagos 100263, Nigeria</div>
+    </div>
+    <div>
+      <a href="https://www.blazonshotsltd.com/" rel="noopener">Rosta HR and payroll</a> ·
+      <a href="services.html">Services</a> ·
+      <a href="team.html">Editorial Team</a> ·
+      <a href="write-for-us.html">Write for Us</a> ·
+      <a href="privacy.html">Privacy Policy</a> ·
+      <a href="terms.html">Terms of Use</a> ·
+      <a href="cookie-policy.html">Cookie Policy</a> ·
+      <a href="editorial-policy.html">Editorial Policy</a> ·
+      <a href="mailto:info@blazonshotsltd.com">info@blazonshotsltd.com</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
