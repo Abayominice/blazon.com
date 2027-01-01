@@ -9,6 +9,7 @@
 - [Websites and apps for student businesses](https://blazonshots.com/student-business-websites.html): Request a website, online order page, booking page or startup app for a student-owned business.
 - [Rosta](https://blazonshots.com/rosta.html): HR and payroll platform for businesses, payroll bureaus and HR firms across Africa.
 - [Products](https://blazonshots.com/apps.html): Rosta and the Blazonshots student platform (in development).
+- [CGPA Class Checker](https://blazonshots.com/cgpa-class-checker.html): Free tool that shows the class of degree for any CGPA on the Nigerian 5-point and polytechnic 4-point scales.
 - [Media Kit](https://blazonshots.com/media-kit.html): Audience, content categories and sponsorship options for advertisers.
 - [Write for Us](https://blazonshots.com/write-for-us.html): Sponsored articles, link insertions and guest posts — guidelines and labelling.
 - [Editorial Team](https://blazonshots.com/team.html): Who runs the blog and how articles are produced.
@@ -35,7 +36,7 @@ Original, practical articles on student technology, campus app development, and 
 - [How PAYE Is Calculated in Nigeria in 2026, With Worked Examples](https://blazonshots.com/blog/paye-calculation-nigeria-2026.html)
 - [How to Write a SIWES Report: Structure, Examples and Mistakes](https://blazonshots.com/blog/how-to-write-siwes-report.html)
 - [How to Run Your First Pay Run in Rosta, From Draft to Payslips](https://blazonshots.com/blog/first-pay-run-in-rosta.html)
-- [CGPA Classes Explained: First Class to Third Class in Nigeria](https://blazonshots.com/blog/cgpa-class-of-degree-nigeria.html)
+- [What Class Is My CGPA? Class of Degree in Nigeria (Table)](https://blazonshots.com/blog/cgpa-class-of-degree-nigeria.html)
 - [How to Run Payroll in Nigeria: A Step-by-Step Guide](https://blazonshots.com/blog/how-to-run-payroll-in-nigeria.html)
 - [How to Calculate Your CGPA in Nigerian Universities](https://blazonshots.com/blog/how-to-calculate-cgpa-nigerian-universities.html)
 - [A Student's Guide to Spotting a Trustworthy Campus App Before You Download It](https://blazonshots.com/blog/spotting-a-trustworthy-campus-app-before-you-download-it.html)

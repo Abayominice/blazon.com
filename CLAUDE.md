@@ -34,7 +34,7 @@ site/student-business-websites.html  paid builds for student businesses: the
 
 - The AdSense loader script (client `ca-pub-4696041272755947`) is in `<head>`
   of content pages only: home, about, services, apps (Products), rosta, team,
-  blog index and every article. The template already includes it.
+  cgpa-class-checker (a tool page), blog index and every article. The template already includes it.
 - It is deliberately NOT on contact, privacy, terms, cookie-policy,
   editorial-policy, student-business-websites (a request form), write-for-us,
   media-kit, order or the Google
