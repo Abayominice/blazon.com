@@ -19,6 +19,8 @@ content/published/    source drafts of published posts (record only)
 site/write-for-us.html  sponsored content / guest post page (no AdSense loader)
 scripts/insert_sponsored_link.py  adds one labelled paid link to an existing post
 content/sponsored-log.md  record of every sponsored article and paid link
+site/media-kit.html   advertiser media kit (no AdSense loader); add real
+                      traffic figures only when the owner supplies them
 site/order.html       private (noindex) order page for partners with a code
 netlify/functions/order.mjs  prices orders and creates Paystack invoices
                       (AB Tech Solutions account); prices live in PRICES there;
@@ -35,7 +37,7 @@ site/student-business-websites.html  paid builds for student businesses: the
   blog index and every article. The template already includes it.
 - It is deliberately NOT on contact, privacy, terms, cookie-policy,
   editorial-policy, student-business-websites (a request form), write-for-us,
-  order or the Google
+  media-kit, order or the Google
   verification file. Do not add it there.
 - No manual `<ins class="adsbygoogle">` ad units anywhere until the owner says
   the site is approved. After approval, Auto ads are switched on in the
