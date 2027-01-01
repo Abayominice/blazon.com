@@ -14,7 +14,7 @@
 
 // Prices in naira, per tier. Edit here to change rates.
 export const PRICES = {
-  retail: { article_supplied: 120000, article_written: 180000, link_insertion: 80000 },
+  retail: { article_supplied: 175000, article_written: 260000, link_insertion: 115000 },
   reseller: { article_supplied: 85000, article_written: 125000, link_insertion: 55000 },
 };
 export const VOLUME = { threshold: 10, percent: 10 }; // 10+ items in one order: 10% off
