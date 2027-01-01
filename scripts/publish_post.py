@@ -127,7 +127,32 @@ def validate(meta, body, date):
         errors.append("body needs at least 2 contextual internal links to other posts or pages")
     if date > dt.date.today() + dt.timedelta(days=1):
         errors.append("publish date is in the future")
+    sp = meta.get("sponsor")
+    if sp is not None:
+        if not isinstance(sp, dict) or not sp.get("name") or not str(sp.get("url", "")).startswith("https://"):
+            errors.append('sponsor must be {"name": "...", "url": "https://..."}')
+        else:
+            dom = sponsor_domain(sp["url"])
+            hits = [h for h in re.findall(r'href="(https?://[^"]+)"', body) if sponsor_domain(h) == dom]
+            if len(hits) > 1:
+                errors.append(f"sponsored articles may contain only one link to {dom}; found {len(hits)}")
     return errors, warnings
+
+
+def sponsor_domain(url):
+    m = re.match(r"https?://(?:www\.)?([^/:]+)", url)
+    return m.group(1).lower() if m else ""
+
+
+def qualify_links(body, sponsor_url=None):
+    """Give every external link rel/target attributes; links to the sponsor get rel="sponsored"."""
+    dom = sponsor_domain(sponsor_url) if sponsor_url else None
+    def fix(m):
+        tag, href = m.group(0), m.group(1)
+        tag = re.sub(r'\s(rel|target)="[^"]*"', "", tag)
+        rel = "sponsored noopener" if dom and sponsor_domain(href) == dom else "noopener"
+        return tag[:-1] + f' rel="{rel}" target="_blank">'
+    return re.sub(r'<a\s[^>]*href="(https?://[^"]+)"[^>]*>', fix, body)
 
 
 def esc(s):
@@ -158,6 +183,17 @@ def render(meta, body, date):
         "articleSection": meta["category"],
         "inLanguage": "en",
     }
+    sp = meta.get("sponsor")
+    meta_line = f'Published {date.strftime("%B %Y")} · Category: {esc(meta["category"])} · By <a href="../team.html">Blazonshots Editorial Team</a> · <a href="../editorial-policy.html">Editorial Policy</a>'
+    if sp:
+        jsonld["sponsor"] = {"@type": "Organization", "name": sp["name"], "url": sp["url"]}
+        body = qualify_links(body, sp["url"])
+        meta_line = f'<strong>Sponsored</strong> · ' + meta_line
+        body = (f'<p class="sponsored-note"><strong>Sponsored content:</strong> This article is sponsored by {esc(sp["name"])}. '
+                f'Blazonshots LTD was paid to publish it and reviewed it under our <a href="../editorial-policy.html">Editorial Policy</a>. '
+                f'See <a href="../write-for-us.html">how we handle sponsored content</a>.</p>\n' + body)
+    else:
+        body = qualify_links(body)
     related = "\n".join(
         f'  <li><a href="{r}.html">{card_title(r)}</a></li>' for r in meta["related"]
     )
@@ -172,6 +208,7 @@ def render(meta, body, date):
         "{{JSONLD}}": json.dumps(jsonld, indent=2, ensure_ascii=False),
         "{{RELATED}}": related,
         "{{BODY}}": body,
+        "{{META_LINE}}": meta_line,
     }
     for k, v in repl.items():
         out = out.replace(k, v)
@@ -186,7 +223,7 @@ def update_blog_index(meta):
         fail(["could not find the blog grid in site/blog.html"])
     card = (
         "\n\n<article class=\"card blog-card\">\n"
-        f"  <p class=\"tag\">{esc(meta['category'])}</p>\n"
+        f"  <p class=\"tag\">{'Sponsored · ' if meta.get('sponsor') else ''}{esc(meta['category'])}</p>\n"
         f"  <h3><a href=\"blog/{meta['slug']}.html\">{esc(meta['title'])}</a></h3>\n"
         f"  <p>{esc(meta['card_summary'])}</p>\n"
         f"  <a class=\"read-more\" href=\"blog/{meta['slug']}.html\">Read article</a>\n"
@@ -217,7 +254,8 @@ def update_home(limit=6):
     if "<!--LATEST:START-->" not in s:
         return
     blog = (SITE / "blog.html").read_text(encoding="utf-8")
-    cards = re.findall(r'<article class="card blog-card">.*?</article>', blog, re.S)[:limit]
+    cards = [c for c in re.findall(r'<article class="card blog-card">.*?</article>', blog, re.S)
+             if 'class="tag">Sponsored' not in c][:limit]
     cards = [c.replace("\n", "\n      ") for c in cards]
     block = "<!--LATEST:START-->\n      " + "\n\n      ".join(cards) + "\n<!--LATEST:END-->"
     s = re.sub(r"<!--LATEST:START-->.*?<!--LATEST:END-->", lambda m: block, s, flags=re.S)

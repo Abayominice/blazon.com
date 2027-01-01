@@ -16,6 +16,9 @@ content/topic-backlog.md  two queues: S (students) and R (payroll, HR and Rosta)
 content/rosta-reference.md  the only source of truth for Rosta features and prices
 content/drafts/       drafts waiting to publish (normally empty)
 content/published/    source drafts of published posts (record only)
+site/write-for-us.html  sponsored content / guest post page (no AdSense loader)
+scripts/insert_sponsored_link.py  adds one labelled paid link to an existing post
+content/sponsored-log.md  record of every sponsored article and paid link
 site/student-business-websites.html  paid builds for student businesses: the
                       form posts to Rosta (/api/public/build-request), which
                       emails each request to info@blazonshotsltd.com
@@ -27,7 +30,8 @@ site/student-business-websites.html  paid builds for student businesses: the
   of content pages only: home, about, services, apps (Products), rosta, team,
   blog index and every article. The template already includes it.
 - It is deliberately NOT on contact, privacy, terms, cookie-policy,
-  editorial-policy, student-business-websites (a request form) or the Google
+  editorial-policy, student-business-websites (a request form), write-for-us
+  or the Google
   verification file. Do not add it there.
 - No manual `<ins class="adsbygoogle">` ad units anywhere until the owner says
   the site is approved. After approval, Auto ads are switched on in the
@@ -188,7 +192,29 @@ between `<p class="lead">` and `<h2>Related articles</h2>`) that is under
 - Fix anything outdated. Keep the existing slug, title and structure.
 - Set `"dateModified"` in its JSON-LD and its `<lastmod>` in
   `site/sitemap.xml` to today.
-The same editorial rules apply. Do not touch posts already over 1,400 words.
+The same editorial rules apply. Do not touch posts already over 1,400 words,
+or any post containing `sponsored-note` (sponsored content).
+
+## Sponsored content (only when the owner asks for a specific order)
+
+The scheduled publisher never writes, refreshes or edits sponsored content.
+Sponsored work happens only when the owner asks in chat for a paid order.
+
+- **Sponsored article:** write or edit the client's text to the normal
+  editorial standard, add `"sponsor": {"name": "...", "url": "https://..."}`
+  to the draft's metadata, and publish with `scripts/publish_post.py`. The
+  script labels it Sponsored, adds the disclosure note, marks the sponsor
+  link `rel="sponsored"`, allows only one sponsor link, and keeps it off the
+  homepage's latest articles. Log it in `content/sponsored-log.md`.
+- **Link insertion:** `python3 scripts/insert_sponsored_link.py <slug>
+  --phrase "exact words" --url https://... --sponsor "Name"`. It refuses
+  payroll/tax/Rosta articles and articles that already carry a paid link, and
+  logs the placement itself.
+- Decline anything in the banned list on `site/write-for-us.html` (gambling,
+  adult, academic cheating/essay services, trading/crypto schemes, payday
+  loans, drugs/health claims, hacking, politics, fake reviews).
+- Never remove `rel="sponsored"` or a disclosure note, even if a client asks.
+- The refresh job skips any post containing `sponsored-note`.
 
 ## When something blocks you
 
