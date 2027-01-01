@@ -43,7 +43,7 @@ services on pages with ads. Link the posts to each other and to the
 chapter-by-chapter hub.
 - [x] Computer Science Final Year Project Topics (With Scope and Methods) — kw: computer science project topics — published 2026-12-25
 - [x] Chapter-by-Chapter Guide to Writing a Final Year Project — kw: how to write final year project — published 2026-12-29
-- [ ] Accounting Final Year Project Topics and Suitable Research Methods — kw: accounting project topics
+- [x] Accounting Final Year Project Topics and Suitable Research Methods — kw: accounting project topics — published 2027-01-01
 - [ ] How to Write Chapter One of a Final Year Project (Background, Problem, Objectives) — kw: how to write chapter one of a project
 - [ ] How to Write a Final Year Project Topic Proposal Your Supervisor Approves — kw: final year project proposal
 - [ ] Business Administration Final Year Project Topics — kw: business administration project topics
@@ -130,7 +130,7 @@ pension or statutory figure must be verified against an official source.)
 - [x] Paying Salaries Straight From Paystack or Flutterwave With Rosta Payouts — kw: pay salaries with paystack — published 2026-12-22
 - [x] NHF, NSITF and ITF: What Nigerian Employers Must Remit and When — kw: nhf nsitf itf remittance — published 2026-12-25
 - [x] How to Run Payroll in Kenya: PAYE, NSSF, SHIF and the Housing Levy — kw: payroll in kenya — published 2026-12-29
-- [ ] Tracking Every Remittance and Deadline in Rosta — kw: payroll remittance tracking
+- [x] Tracking Every Remittance and Deadline in Rosta — kw: payroll remittance tracking — published 2027-01-01
 - [ ] Gross to Net: How to Make a Salary Offer Your Candidate Understands — kw: gross to net salary nigeria
 - [ ] Switching Payroll Systems Mid-Year: Opening Balances in Rosta — kw: switch payroll software
 - [ ] Rent Relief and Other Employee Tax Reliefs Under Nigeria's 2026 Tax Rules — kw: rent relief nigeria 2026

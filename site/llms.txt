@@ -16,6 +16,8 @@
 
 Original, practical articles on student technology, campus app development, and digital trust and safety. See the [Editorial Policy](https://blazonshots.com/editorial-policy.html) for how content is produced and reviewed.
 
+- [Payroll Remittance Tracking in Rosta: Every Deadline in One List](https://blazonshots.com/blog/payroll-remittance-tracking-rosta.html)
+- [Accounting Project Topics With Suitable Research Methods](https://blazonshots.com/blog/accounting-project-topics.html)
 - [How to Run Payroll in Kenya: PAYE, NSSF, SHIF and Housing Levy](https://blazonshots.com/blog/payroll-in-kenya.html)
 - [How to Write a Final Year Project: A Chapter-by-Chapter Guide](https://blazonshots.com/blog/how-to-write-final-year-project.html)
 - [NHF, NSITF and ITF: What Nigerian Employers Must Remit](https://blazonshots.com/blog/nhf-nsitf-itf-remittance.html)
